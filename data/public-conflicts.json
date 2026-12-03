@@ -1,0 +1,211 @@
+{
+  "schema_version": "xuanqing.public-conflicts.v1",
+  "claims": [
+    {
+      "claim_id": "claim.reference.strength.not-month-only",
+      "school_id": null,
+      "tradition_id": "source-witness.ren-tieshao-commentary",
+      "concept_ids": [
+        "bazi.state.strength",
+        "bazi.technique.de-ling",
+        "bazi.technique.rooting",
+        "bazi.technique.de-di"
+      ],
+      "claim_type": "heuristic_claim",
+      "text": "旺衰不能只按月令作机械判断；还须检查年、日、时的损益以及日主是否通根。",
+      "uncertainty": "medium",
+      "risk_label": "source_scoped_traditional_framework",
+      "evidence_ids": [
+        "ev.reference.ditian.strength-root"
+      ]
+    },
+    {
+      "claim_id": "claim.reference.pattern.minimum-conditions",
+      "school_id": null,
+      "tradition_id": "source-witness.ren-tieshao-commentary",
+      "concept_ids": [
+        "bazi.system.pattern",
+        "bazi.pattern.established",
+        "bazi.pattern.broken"
+      ],
+      "claim_type": "heuristic_claim",
+      "text": "格局判断至少要看月令所得、天干透出、司令、真假与清浊，不能只按关系名称命中。",
+      "uncertainty": "medium",
+      "risk_label": "source_scoped_traditional_framework",
+      "evidence_ids": [
+        "ev.reference.ditian.pattern"
+      ]
+    },
+    {
+      "claim_id": "claim.reference.kill-resource.conditions",
+      "school_id": null,
+      "tradition_id": "source-witness.sanming-tonghui",
+      "concept_ids": [
+        "bazi.pattern.kill-resource",
+        "bazi.tengod.seven-killings",
+        "bazi.tengod.resource-group",
+        "bazi.state.strength"
+      ],
+      "claim_type": "heuristic_claim",
+      "text": "杀印相生的资料表达同时要求考察日主强弱、印绶助化以及制合生化是否太过或不及。",
+      "uncertainty": "medium",
+      "risk_label": "source_scoped_traditional_framework",
+      "evidence_ids": [
+        "ev.reference.sanming.kill-resource"
+      ]
+    },
+    {
+      "claim_id": "claim.reference.storage.open-by-clash",
+      "school_id": null,
+      "tradition_id": "source-witness.sanming-tonghui",
+      "concept_ids": [
+        "bazi.technique.storage",
+        "bazi.technique.open-storage"
+      ],
+      "claim_type": "school_interpretation",
+      "text": "《三命通会》杂气财官条保留了墓库在特定条件下喜透、喜冲刑的口径，同时也写明身弱、冲刑太过等例外。",
+      "uncertainty": "high",
+      "risk_label": "source_scoped_traditional_framework",
+      "evidence_ids": [
+        "ev.reference.sanming.storage"
+      ]
+    },
+    {
+      "claim_id": "claim.reference.storage.no-universal-opening",
+      "school_id": null,
+      "tradition_id": "source-witness.ren-tieshao-commentary",
+      "concept_ids": [
+        "bazi.technique.storage",
+        "bazi.technique.open-storage"
+      ],
+      "claim_type": "school_interpretation",
+      "text": "《滴天髓阐微》反对把墓库一概解释为逢冲即发，要求先看强弱、喜忌以及冲是否伤到本根。",
+      "uncertainty": "medium",
+      "risk_label": "source_scoped_traditional_framework",
+      "evidence_ids": [
+        "ev.reference.ditian.storage"
+      ]
+    },
+    {
+      "claim_id": "claim.reference.interactions.presence-only",
+      "school_id": null,
+      "tradition_id": "implementation.openfate-1.1.2",
+      "concept_ids": [
+        "bazi.relationship.combine",
+        "bazi.relationship.clash",
+        "bazi.relationship.punishment",
+        "bazi.relationship.harm",
+        "bazi.relationship.break"
+      ],
+      "claim_type": "deterministic_rule",
+      "text": "当前 OpenFate 关系模块只检测关系的出现与类型，不提供能量分数、吉凶或应期。",
+      "uncertainty": "low",
+      "risk_label": "implementation_boundary",
+      "evidence_ids": [
+        "ev.reference.openfate.interactions"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "ev.reference.ditian.strength-root",
+      "source_id": "src.classic.ditian-sui-chanwei.wikimedia.20260730",
+      "anchor": {
+        "kind": "line",
+        "line_start": 2458,
+        "line_end": 2458
+      },
+      "support_type": "source_witness",
+      "quote": "旺衰不可只按月令死判，须合看四柱损益与通根。",
+      "review_status": "reviewed"
+    },
+    {
+      "evidence_id": "ev.reference.ditian.pattern",
+      "source_id": "src.classic.ditian-sui-chanwei.wikimedia.20260730",
+      "anchor": {
+        "kind": "line",
+        "line_start": 2094,
+        "line_end": 2094
+      },
+      "support_type": "source_witness",
+      "quote": "先观月令、透干与司令，再分真假清浊。",
+      "review_status": "reviewed"
+    },
+    {
+      "evidence_id": "ev.reference.sanming.kill-resource",
+      "source_id": "src.classic.sanming-tonghui.siku.vol5.wikimedia.20260730",
+      "anchor": {
+        "kind": "line",
+        "line_start": 78,
+        "line_end": 78
+      },
+      "support_type": "source_witness",
+      "quote": "杀见印、杀助印生，并须轻重得所。",
+      "review_status": "reviewed"
+    },
+    {
+      "evidence_id": "ev.reference.sanming.storage",
+      "source_id": "src.classic.sanming-tonghui.siku.vol5.wikimedia.20260730",
+      "anchor": {
+        "kind": "line",
+        "line_start": 153,
+        "line_end": 159
+      },
+      "support_type": "source_witness",
+      "quote": "杂气财官条的透出、冲刑及太过不及条件。",
+      "review_status": "reviewed"
+    },
+    {
+      "evidence_id": "ev.reference.ditian.storage",
+      "source_id": "src.classic.ditian-sui-chanwei.wikimedia.20260730",
+      "anchor": {
+        "kind": "line",
+        "line_start": 496,
+        "line_end": 496
+      },
+      "support_type": "source_witness",
+      "quote": "四库之冲亦有宜不宜，所谓墓库逢冲则发不可一概而论。",
+      "review_status": "reviewed"
+    },
+    {
+      "evidence_id": "ev.reference.openfate.interactions",
+      "source_id": "src.openfate.bazi-engine.interactions.v1.1.2",
+      "anchor": {
+        "kind": "line",
+        "line_start": 1,
+        "line_end": 65
+      },
+      "support_type": "implementation",
+      "quote": "Returns presence/type only — scoring and energy deltas are NOT included.",
+      "review_status": "reviewed"
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_id": "conflict.storage.opening-applicability",
+      "conflict_type": "applicability_condition",
+      "left_ref": "claim.reference.storage.open-by-clash",
+      "right_ref": "claim.reference.storage.no-universal-opening",
+      "description": "两份古籍见证对墓库冲开的适用范围和优先级不同。",
+      "resolution_status": "open",
+      "resolution": "检索时并列返回；必须结合强弱、喜忌、所藏、透干与是否伤根，不发布“逢冲必开”的公共规则。",
+      "evidence_ids": [
+        "ev.reference.sanming.storage",
+        "ev.reference.ditian.storage"
+      ]
+    },
+    {
+      "conflict_id": "conflict.interactions.applicability",
+      "conflict_type": "applicability_condition",
+      "left_ref": "claim.reference.interactions.presence-only",
+      "right_ref": "ev.reference.ditian.storage",
+      "description": "工程表可以稳定检测刑害破是否出现，但古籍注家对这些关系是否应独立参与结论存在异议。",
+      "resolution_status": "resolved",
+      "resolution": "公共层只返回 presence；解释层按来源决定是否使用及其优先级。",
+      "evidence_ids": [
+        "ev.reference.openfate.interactions",
+        "ev.reference.ditian.storage"
+      ]
+    }
+  ]
+}

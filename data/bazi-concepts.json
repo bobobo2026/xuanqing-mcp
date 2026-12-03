@@ -1,0 +1,1250 @@
+{
+  "schema_version": "xuanqing.bazi-public-concepts.v1",
+  "domain_id": "bazi",
+  "concepts": [
+    {
+      "concept_id": "bazi.object.heavenly-stem",
+      "canonical_name": "天干",
+      "concept_type": "basic_object",
+      "aliases": [
+        "干",
+        "天元"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.object.earthly-branch",
+        "bazi.object.four-pillars"
+      ],
+      "stable_summary": "干支纪时体系中的十个符号：甲、乙、丙、丁、戊、己、庚、辛、壬、癸。"
+    },
+    {
+      "concept_id": "bazi.object.earthly-branch",
+      "canonical_name": "地支",
+      "concept_type": "basic_object",
+      "aliases": [
+        "支",
+        "地元"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.object.heavenly-stem",
+        "bazi.object.hidden-stem"
+      ],
+      "stable_summary": "干支纪时体系中的十二个符号：子、丑、寅、卯、辰、巳、午、未、申、酉、戌、亥。"
+    },
+    {
+      "concept_id": "bazi.object.four-pillars",
+      "canonical_name": "四柱",
+      "concept_type": "chart_structure",
+      "aliases": [
+        "八字四柱"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.pillar.year",
+        "bazi.pillar.month",
+        "bazi.pillar.day",
+        "bazi.pillar.hour"
+      ],
+      "stable_summary": "由出生时间换算得到的年、月、日、时四组干支。"
+    },
+    {
+      "concept_id": "bazi.pillar.year",
+      "canonical_name": "年柱",
+      "concept_type": "chart_structure",
+      "aliases": [
+        "年住"
+      ],
+      "parent_id": "bazi.object.four-pillars",
+      "related_concept_ids": [
+        "bazi.pillar.month",
+        "bazi.pillar.day",
+        "bazi.pillar.hour"
+      ],
+      "stable_summary": "四柱中对应出生年份的一组天干地支。"
+    },
+    {
+      "concept_id": "bazi.pillar.month",
+      "canonical_name": "月柱",
+      "concept_type": "chart_structure",
+      "aliases": [
+        "月住"
+      ],
+      "parent_id": "bazi.object.four-pillars",
+      "related_concept_ids": [
+        "bazi.object.month-command"
+      ],
+      "stable_summary": "四柱中对应出生月份节气区间的一组天干地支。"
+    },
+    {
+      "concept_id": "bazi.pillar.day",
+      "canonical_name": "日柱",
+      "concept_type": "chart_structure",
+      "aliases": [
+        "日住"
+      ],
+      "parent_id": "bazi.object.four-pillars",
+      "related_concept_ids": [
+        "bazi.object.day-master"
+      ],
+      "stable_summary": "四柱中对应出生日期的一组天干地支。"
+    },
+    {
+      "concept_id": "bazi.pillar.hour",
+      "canonical_name": "时柱",
+      "concept_type": "chart_structure",
+      "aliases": [
+        "时住",
+        "石柱"
+      ],
+      "parent_id": "bazi.object.four-pillars",
+      "related_concept_ids": [
+        "bazi.pillar.day"
+      ],
+      "stable_summary": "四柱中对应出生时辰的一组天干地支。"
+    },
+    {
+      "concept_id": "bazi.object.day-master",
+      "canonical_name": "日主",
+      "concept_type": "chart_role",
+      "aliases": [
+        "日元",
+        "日圆"
+      ],
+      "parent_id": "bazi.pillar.day",
+      "related_concept_ids": [
+        "bazi.object.month-command",
+        "bazi.system.ten-gods"
+      ],
+      "stable_summary": "日柱天干在命盘分析中的角色名称，也是十神关系的参照点。"
+    },
+    {
+      "concept_id": "bazi.object.month-command",
+      "canonical_name": "月令",
+      "concept_type": "chart_role",
+      "aliases": [
+        "月支当令"
+      ],
+      "parent_id": "bazi.pillar.month",
+      "related_concept_ids": [
+        "bazi.state.strength",
+        "bazi.object.day-master"
+      ],
+      "stable_summary": "月柱地支在季节与旺衰分析中的角色名称。"
+    },
+    {
+      "concept_id": "bazi.object.hidden-stem",
+      "canonical_name": "藏干",
+      "concept_type": "chart_structure",
+      "aliases": [
+        "地支藏干",
+        "支藏干"
+      ],
+      "parent_id": "bazi.object.earthly-branch",
+      "related_concept_ids": [
+        "bazi.technique.rooting",
+        "bazi.technique.revealing"
+      ],
+      "stable_summary": "传统干支体系中与各地支关联的一组天干。"
+    },
+    {
+      "concept_id": "bazi.relationship.generate",
+      "canonical_name": "生",
+      "concept_type": "five_phase_relation",
+      "aliases": [
+        "相生",
+        "生扶"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.relationship.control"
+      ],
+      "stable_summary": "五行关系中木生火、火生土、土生金、金生水、水生木的关系类别。"
+    },
+    {
+      "concept_id": "bazi.relationship.control",
+      "canonical_name": "克",
+      "concept_type": "five_phase_relation",
+      "aliases": [
+        "相克",
+        "克制"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.relationship.generate"
+      ],
+      "stable_summary": "五行关系中木克土、土克水、水克火、火克金、金克木的关系类别。"
+    },
+    {
+      "concept_id": "bazi.relationship.combine",
+      "canonical_name": "合",
+      "concept_type": "stem_branch_relation",
+      "aliases": [
+        "相合",
+        "合局",
+        "六合"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.relationship.stem-combine",
+        "bazi.relationship.branch-six-combine",
+        "bazi.relationship.clash"
+      ],
+      "stable_summary": "干支关系中的组合类总称；具体成立条件应由天干合、六合等子类型分别表达。"
+    },
+    {
+      "concept_id": "bazi.relationship.stem-combine",
+      "canonical_name": "天干合",
+      "concept_type": "stem_branch_relation",
+      "aliases": [
+        "五合",
+        "天干五合"
+      ],
+      "parent_id": "bazi.relationship.combine",
+      "related_concept_ids": [
+        "bazi.object.heavenly-stem"
+      ],
+      "stable_summary": "十天干之间按既定配对定义的合关系。"
+    },
+    {
+      "concept_id": "bazi.relationship.branch-six-combine",
+      "canonical_name": "地支六合",
+      "concept_type": "stem_branch_relation",
+      "aliases": [
+        "六合",
+        "支合"
+      ],
+      "parent_id": "bazi.relationship.combine",
+      "related_concept_ids": [
+        "bazi.object.earthly-branch"
+      ],
+      "stable_summary": "十二地支之间按六组配对定义的合关系。"
+    },
+    {
+      "concept_id": "bazi.relationship.clash",
+      "canonical_name": "冲",
+      "concept_type": "stem_branch_relation",
+      "aliases": [
+        "相冲",
+        "六冲"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.relationship.combine",
+        "bazi.relationship.punishment",
+        "bazi.relationship.harm"
+      ],
+      "stable_summary": "地支关系中的六组相冲关系类别。"
+    },
+    {
+      "concept_id": "bazi.relationship.punishment",
+      "canonical_name": "刑",
+      "concept_type": "stem_branch_relation",
+      "aliases": [
+        "相刑",
+        "三刑"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.relationship.clash",
+        "bazi.relationship.harm"
+      ],
+      "stable_summary": "地支关系中按特定组合定义的刑关系类别。"
+    },
+    {
+      "concept_id": "bazi.relationship.harm",
+      "canonical_name": "害",
+      "concept_type": "stem_branch_relation",
+      "aliases": [
+        "相害",
+        "六害"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.relationship.clash",
+        "bazi.relationship.break"
+      ],
+      "stable_summary": "地支关系中的六组相害关系类别。"
+    },
+    {
+      "concept_id": "bazi.relationship.break",
+      "canonical_name": "破",
+      "concept_type": "stem_branch_relation",
+      "aliases": [
+        "相破",
+        "六破"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.relationship.harm"
+      ],
+      "stable_summary": "地支关系中按特定配对定义的破关系类别。"
+    },
+    {
+      "concept_id": "bazi.system.ten-gods",
+      "canonical_name": "十神",
+      "concept_type": "relational_system",
+      "aliases": [
+        "十神体系",
+        "师神"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.object.day-master",
+        "bazi.tengod.peer-group",
+        "bazi.tengod.output-group",
+        "bazi.tengod.wealth-group",
+        "bazi.tengod.authority-group",
+        "bazi.tengod.resource-group"
+      ],
+      "stable_summary": "以日主为参照，根据五行生克与阴阳同异形成的十种关系标签。"
+    },
+    {
+      "concept_id": "bazi.tengod.peer-group",
+      "canonical_name": "比劫",
+      "concept_type": "ten_god_group",
+      "aliases": [
+        "比肩劫财"
+      ],
+      "parent_id": "bazi.system.ten-gods",
+      "related_concept_ids": [
+        "bazi.tengod.friend",
+        "bazi.tengod.rob-wealth"
+      ],
+      "stable_summary": "十神中与日主同五行的比肩和劫财分组。"
+    },
+    {
+      "concept_id": "bazi.tengod.output-group",
+      "canonical_name": "食伤",
+      "concept_type": "ten_god_group",
+      "aliases": [
+        "食神伤官"
+      ],
+      "parent_id": "bazi.system.ten-gods",
+      "related_concept_ids": [
+        "bazi.tengod.eating-god",
+        "bazi.tengod.hurting-officer"
+      ],
+      "stable_summary": "十神中由日主所生的食神和伤官分组。"
+    },
+    {
+      "concept_id": "bazi.tengod.wealth-group",
+      "canonical_name": "财星",
+      "concept_type": "ten_god_group",
+      "aliases": [
+        "财",
+        "正偏财"
+      ],
+      "parent_id": "bazi.system.ten-gods",
+      "related_concept_ids": [
+        "bazi.tengod.direct-wealth",
+        "bazi.tengod.indirect-wealth"
+      ],
+      "stable_summary": "十神中被日主所克的正财和偏财分组。"
+    },
+    {
+      "concept_id": "bazi.tengod.authority-group",
+      "canonical_name": "官杀",
+      "concept_type": "ten_god_group",
+      "aliases": [
+        "官星",
+        "正官七杀"
+      ],
+      "parent_id": "bazi.system.ten-gods",
+      "related_concept_ids": [
+        "bazi.tengod.direct-officer",
+        "bazi.tengod.seven-killings"
+      ],
+      "stable_summary": "十神中克日主的正官和七杀分组。"
+    },
+    {
+      "concept_id": "bazi.tengod.resource-group",
+      "canonical_name": "印星",
+      "concept_type": "ten_god_group",
+      "aliases": [
+        "印",
+        "正偏印"
+      ],
+      "parent_id": "bazi.system.ten-gods",
+      "related_concept_ids": [
+        "bazi.tengod.direct-resource",
+        "bazi.tengod.indirect-resource"
+      ],
+      "stable_summary": "十神中生日主的正印和偏印分组。"
+    },
+    {
+      "concept_id": "bazi.tengod.friend",
+      "canonical_name": "比肩",
+      "concept_type": "ten_god",
+      "aliases": [],
+      "parent_id": "bazi.tengod.peer-group",
+      "related_concept_ids": [
+        "bazi.tengod.rob-wealth"
+      ],
+      "stable_summary": "与日主同五行且阴阳属性相同的十神标签。"
+    },
+    {
+      "concept_id": "bazi.tengod.rob-wealth",
+      "canonical_name": "劫财",
+      "concept_type": "ten_god",
+      "aliases": [],
+      "parent_id": "bazi.tengod.peer-group",
+      "related_concept_ids": [
+        "bazi.tengod.friend"
+      ],
+      "stable_summary": "与日主同五行且阴阳属性不同的十神标签。"
+    },
+    {
+      "concept_id": "bazi.tengod.eating-god",
+      "canonical_name": "食神",
+      "concept_type": "ten_god",
+      "aliases": [],
+      "parent_id": "bazi.tengod.output-group",
+      "related_concept_ids": [
+        "bazi.tengod.hurting-officer"
+      ],
+      "stable_summary": "由日主所生且阴阳属性相同的十神标签。"
+    },
+    {
+      "concept_id": "bazi.tengod.hurting-officer",
+      "canonical_name": "伤官",
+      "concept_type": "ten_god",
+      "aliases": [],
+      "parent_id": "bazi.tengod.output-group",
+      "related_concept_ids": [
+        "bazi.tengod.eating-god"
+      ],
+      "stable_summary": "由日主所生且阴阳属性不同的十神标签。"
+    },
+    {
+      "concept_id": "bazi.tengod.direct-wealth",
+      "canonical_name": "正财",
+      "concept_type": "ten_god",
+      "aliases": [],
+      "parent_id": "bazi.tengod.wealth-group",
+      "related_concept_ids": [
+        "bazi.tengod.indirect-wealth"
+      ],
+      "stable_summary": "被日主所克且阴阳属性不同的十神标签。"
+    },
+    {
+      "concept_id": "bazi.tengod.indirect-wealth",
+      "canonical_name": "偏财",
+      "concept_type": "ten_god",
+      "aliases": [],
+      "parent_id": "bazi.tengod.wealth-group",
+      "related_concept_ids": [
+        "bazi.tengod.direct-wealth"
+      ],
+      "stable_summary": "被日主所克且阴阳属性相同的十神标签。"
+    },
+    {
+      "concept_id": "bazi.tengod.direct-officer",
+      "canonical_name": "正官",
+      "concept_type": "ten_god",
+      "aliases": [],
+      "parent_id": "bazi.tengod.authority-group",
+      "related_concept_ids": [
+        "bazi.tengod.seven-killings"
+      ],
+      "stable_summary": "克日主且阴阳属性不同的十神标签。"
+    },
+    {
+      "concept_id": "bazi.tengod.seven-killings",
+      "canonical_name": "七杀",
+      "concept_type": "ten_god",
+      "aliases": [
+        "偏官"
+      ],
+      "parent_id": "bazi.tengod.authority-group",
+      "related_concept_ids": [
+        "bazi.tengod.direct-officer",
+        "bazi.pattern.kill-resource"
+      ],
+      "stable_summary": "克日主且阴阳属性相同的十神标签。"
+    },
+    {
+      "concept_id": "bazi.tengod.direct-resource",
+      "canonical_name": "正印",
+      "concept_type": "ten_god",
+      "aliases": [],
+      "parent_id": "bazi.tengod.resource-group",
+      "related_concept_ids": [
+        "bazi.tengod.indirect-resource"
+      ],
+      "stable_summary": "生日主且阴阳属性不同的十神标签。"
+    },
+    {
+      "concept_id": "bazi.tengod.indirect-resource",
+      "canonical_name": "偏印",
+      "concept_type": "ten_god",
+      "aliases": [
+        "枭神"
+      ],
+      "parent_id": "bazi.tengod.resource-group",
+      "related_concept_ids": [
+        "bazi.tengod.direct-resource"
+      ],
+      "stable_summary": "生日主且阴阳属性相同的十神标签。"
+    },
+    {
+      "concept_id": "bazi.state.strength",
+      "canonical_name": "旺衰",
+      "concept_type": "state_system",
+      "aliases": [
+        "强弱",
+        "身强身弱"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.object.day-master",
+        "bazi.system.twelve-stages"
+      ],
+      "stable_summary": "用于描述命盘对象在特定季节、位置或关系条件下相对状态的分析类别。"
+    },
+    {
+      "concept_id": "bazi.system.twelve-stages",
+      "canonical_name": "十二长生",
+      "concept_type": "state_system",
+      "aliases": [
+        "十二长生宫",
+        "长生十二神"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.state.strength"
+      ],
+      "stable_summary": "以长生、沐浴、冠带、临官、帝旺、衰、病、死、墓、绝、胎、养命名的十二状态体系。"
+    },
+    {
+      "concept_id": "bazi.stage.changsheng",
+      "canonical_name": "长生",
+      "concept_type": "twelve_stage",
+      "aliases": [],
+      "parent_id": "bazi.system.twelve-stages",
+      "related_concept_ids": [],
+      "stable_summary": "十二长生体系中的一个命名状态。"
+    },
+    {
+      "concept_id": "bazi.stage.muyu",
+      "canonical_name": "沐浴",
+      "concept_type": "twelve_stage",
+      "aliases": [],
+      "parent_id": "bazi.system.twelve-stages",
+      "related_concept_ids": [],
+      "stable_summary": "十二长生体系中的一个命名状态。"
+    },
+    {
+      "concept_id": "bazi.stage.guandai",
+      "canonical_name": "冠带",
+      "concept_type": "twelve_stage",
+      "aliases": [
+        "关带"
+      ],
+      "parent_id": "bazi.system.twelve-stages",
+      "related_concept_ids": [],
+      "stable_summary": "十二长生体系中的一个命名状态。"
+    },
+    {
+      "concept_id": "bazi.stage.linguan",
+      "canonical_name": "临官",
+      "concept_type": "twelve_stage",
+      "aliases": [],
+      "parent_id": "bazi.system.twelve-stages",
+      "related_concept_ids": [],
+      "stable_summary": "十二长生体系中的一个命名状态。"
+    },
+    {
+      "concept_id": "bazi.stage.diwang",
+      "canonical_name": "帝旺",
+      "concept_type": "twelve_stage",
+      "aliases": [
+        "帝望"
+      ],
+      "parent_id": "bazi.system.twelve-stages",
+      "related_concept_ids": [],
+      "stable_summary": "十二长生体系中的一个命名状态。"
+    },
+    {
+      "concept_id": "bazi.stage.shuai",
+      "canonical_name": "衰",
+      "concept_type": "twelve_stage",
+      "aliases": [],
+      "parent_id": "bazi.system.twelve-stages",
+      "related_concept_ids": [],
+      "stable_summary": "十二长生体系中的一个命名状态。"
+    },
+    {
+      "concept_id": "bazi.stage.bing",
+      "canonical_name": "病",
+      "concept_type": "twelve_stage",
+      "aliases": [],
+      "parent_id": "bazi.system.twelve-stages",
+      "related_concept_ids": [],
+      "stable_summary": "十二长生体系中的一个命名状态。"
+    },
+    {
+      "concept_id": "bazi.stage.si",
+      "canonical_name": "死",
+      "concept_type": "twelve_stage",
+      "aliases": [],
+      "parent_id": "bazi.system.twelve-stages",
+      "related_concept_ids": [],
+      "stable_summary": "十二长生体系中的一个命名状态。"
+    },
+    {
+      "concept_id": "bazi.stage.mu",
+      "canonical_name": "墓",
+      "concept_type": "twelve_stage",
+      "aliases": [
+        "入墓"
+      ],
+      "parent_id": "bazi.system.twelve-stages",
+      "related_concept_ids": [
+        "bazi.technique.storage"
+      ],
+      "stable_summary": "十二长生体系中的一个命名状态。"
+    },
+    {
+      "concept_id": "bazi.stage.jue",
+      "canonical_name": "绝",
+      "concept_type": "twelve_stage",
+      "aliases": [],
+      "parent_id": "bazi.system.twelve-stages",
+      "related_concept_ids": [],
+      "stable_summary": "十二长生体系中的一个命名状态。"
+    },
+    {
+      "concept_id": "bazi.stage.tai",
+      "canonical_name": "胎",
+      "concept_type": "twelve_stage",
+      "aliases": [],
+      "parent_id": "bazi.system.twelve-stages",
+      "related_concept_ids": [],
+      "stable_summary": "十二长生体系中的一个命名状态。"
+    },
+    {
+      "concept_id": "bazi.stage.yang",
+      "canonical_name": "养",
+      "concept_type": "twelve_stage",
+      "aliases": [],
+      "parent_id": "bazi.system.twelve-stages",
+      "related_concept_ids": [],
+      "stable_summary": "十二长生体系中的一个命名状态。"
+    },
+    {
+      "concept_id": "bazi.technique.rooting",
+      "canonical_name": "通根",
+      "concept_type": "analysis_technique",
+      "aliases": [
+        "有根",
+        "扎根"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.object.hidden-stem",
+        "bazi.technique.revealing"
+      ],
+      "stable_summary": "检查天干与地支藏干之间是否存在同类根气的分析方法。"
+    },
+    {
+      "concept_id": "bazi.technique.revealing",
+      "canonical_name": "透干",
+      "concept_type": "analysis_technique",
+      "aliases": [
+        "透出天干"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.object.hidden-stem",
+        "bazi.technique.rooting"
+      ],
+      "stable_summary": "检查地支藏干中的天干是否在命盘天干位置出现的分析方法。"
+    },
+    {
+      "concept_id": "bazi.technique.de-di",
+      "canonical_name": "得地",
+      "concept_type": "analysis_technique",
+      "aliases": [],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.technique.rooting",
+        "bazi.state.strength"
+      ],
+      "stable_summary": "描述某对象从地支位置获得根基或状态支持的分析术语。"
+    },
+    {
+      "concept_id": "bazi.technique.sitting-branch",
+      "canonical_name": "坐支",
+      "concept_type": "analysis_technique",
+      "aliases": [
+        "坐下",
+        "坐"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.technique.same-pillar"
+      ],
+      "stable_summary": "某柱天干下方同柱地支的相对位置称谓。"
+    },
+    {
+      "concept_id": "bazi.technique.same-pillar",
+      "canonical_name": "同柱",
+      "concept_type": "analysis_technique",
+      "aliases": [
+        "竖看"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.technique.sitting-branch",
+        "bazi.technique.horizontal"
+      ],
+      "stable_summary": "在同一柱内检查天干与地支关系的分析视角。"
+    },
+    {
+      "concept_id": "bazi.technique.horizontal",
+      "canonical_name": "横看",
+      "concept_type": "analysis_technique",
+      "aliases": [
+        "柱间关系"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.relationship.combine",
+        "bazi.relationship.clash",
+        "bazi.relationship.punishment",
+        "bazi.relationship.harm"
+      ],
+      "stable_summary": "跨柱检查天干或地支之间关系的分析视角。"
+    },
+    {
+      "concept_id": "bazi.system.pattern",
+      "canonical_name": "格局",
+      "concept_type": "pattern_system",
+      "aliases": [
+        "命局格局"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.pattern.kill-resource",
+        "bazi.pattern.output-wealth",
+        "bazi.pattern.wealth-officer"
+      ],
+      "stable_summary": "对命盘中多种十神及其关系组合进行归类的传统分析体系。"
+    },
+    {
+      "concept_id": "bazi.pattern.kill-resource",
+      "canonical_name": "杀印相生",
+      "concept_type": "pattern",
+      "aliases": [
+        "杀印相生格"
+      ],
+      "parent_id": "bazi.system.pattern",
+      "related_concept_ids": [
+        "bazi.tengod.seven-killings",
+        "bazi.tengod.resource-group"
+      ],
+      "stable_summary": "以七杀、印星与日主之间的相生关系命名的一类格局结构。"
+    },
+    {
+      "concept_id": "bazi.pattern.output-wealth",
+      "canonical_name": "食神生财",
+      "concept_type": "pattern",
+      "aliases": [],
+      "parent_id": "bazi.system.pattern",
+      "related_concept_ids": [
+        "bazi.tengod.eating-god",
+        "bazi.tengod.wealth-group"
+      ],
+      "stable_summary": "以食神与财星之间相生关系命名的一类格局结构。"
+    },
+    {
+      "concept_id": "bazi.pattern.wealth-officer",
+      "canonical_name": "财官相生",
+      "concept_type": "pattern",
+      "aliases": [
+        "财官双美"
+      ],
+      "parent_id": "bazi.system.pattern",
+      "related_concept_ids": [
+        "bazi.tengod.wealth-group",
+        "bazi.tengod.authority-group"
+      ],
+      "stable_summary": "以财星与官星之间关系命名的一类格局结构。"
+    },
+    {
+      "concept_id": "bazi.system.shensha",
+      "canonical_name": "神煞",
+      "concept_type": "auxiliary_system",
+      "aliases": [
+        "神上",
+        "身上",
+        "绅杀"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.shensha.tianyi",
+        "bazi.shensha.taiji",
+        "bazi.shensha.peach",
+        "bazi.shensha.travel-horse"
+      ],
+      "stable_summary": "按干支组合查取特定命名标记的传统辅助体系。"
+    },
+    {
+      "concept_id": "bazi.shensha.tianyi",
+      "canonical_name": "天乙贵人",
+      "concept_type": "shensha",
+      "aliases": [
+        "天意贵人",
+        "天以贵人"
+      ],
+      "parent_id": "bazi.system.shensha",
+      "related_concept_ids": [
+        "bazi.shensha.taiji"
+      ],
+      "stable_summary": "神煞体系中的一个命名标记，具体查法和解释属于流派规则。"
+    },
+    {
+      "concept_id": "bazi.shensha.taiji",
+      "canonical_name": "太极贵人",
+      "concept_type": "shensha",
+      "aliases": [],
+      "parent_id": "bazi.system.shensha",
+      "related_concept_ids": [
+        "bazi.shensha.tianyi"
+      ],
+      "stable_summary": "神煞体系中的一个命名标记，具体查法和解释属于流派规则。"
+    },
+    {
+      "concept_id": "bazi.shensha.peach",
+      "canonical_name": "桃花",
+      "concept_type": "shensha",
+      "aliases": [
+        "桃花煞",
+        "桃花沙"
+      ],
+      "parent_id": "bazi.system.shensha",
+      "related_concept_ids": [
+        "bazi.field.relationship"
+      ],
+      "stable_summary": "神煞体系中的一个命名标记，具体查法和解释属于流派规则。"
+    },
+    {
+      "concept_id": "bazi.shensha.travel-horse",
+      "canonical_name": "驿马",
+      "concept_type": "shensha",
+      "aliases": [
+        "异马"
+      ],
+      "parent_id": "bazi.system.shensha",
+      "related_concept_ids": [
+        "bazi.field.life-rhythm"
+      ],
+      "stable_summary": "神煞体系中的一个命名标记，具体查法和解释属于流派规则。"
+    },
+    {
+      "concept_id": "bazi.system.nayin",
+      "canonical_name": "纳音",
+      "concept_type": "auxiliary_system",
+      "aliases": [
+        "六十甲子纳音"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.object.four-pillars"
+      ],
+      "stable_summary": "将六十组干支组合映射为三十个纳音名称的传统分类体系。"
+    },
+    {
+      "concept_id": "bazi.technique.climate-regulation",
+      "canonical_name": "调候",
+      "concept_type": "analysis_technique",
+      "aliases": [
+        "寒暖燥湿"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.object.month-command"
+      ],
+      "stable_summary": "围绕季节寒暖燥湿条件讨论命局平衡的传统分析方法。"
+    },
+    {
+      "concept_id": "bazi.technique.storage",
+      "canonical_name": "财库/墓库",
+      "concept_type": "analysis_technique",
+      "aliases": [
+        "财库",
+        "墓库",
+        "入库"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.technique.open-storage",
+        "bazi.stage.mu"
+      ],
+      "stable_summary": "将部分地支及入墓状态用于描述收藏、墓库关系的传统分析术语。"
+    },
+    {
+      "concept_id": "bazi.technique.open-storage",
+      "canonical_name": "开库",
+      "concept_type": "analysis_technique",
+      "aliases": [
+        "财库开",
+        "开财库"
+      ],
+      "parent_id": "bazi.technique.storage",
+      "related_concept_ids": [
+        "bazi.time.annual"
+      ],
+      "stable_summary": "讨论墓库在特定干支关系或时间条件下发生变化的传统分析术语。"
+    },
+    {
+      "concept_id": "bazi.time.luck-pillar",
+      "canonical_name": "大运",
+      "concept_type": "time_system",
+      "aliases": [
+        "十年大运"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.time.start",
+        "bazi.time.annual",
+        "bazi.time.timing"
+      ],
+      "stable_summary": "按一定起运方法排列的阶段性干支序列，通常以十年为一段。"
+    },
+    {
+      "concept_id": "bazi.time.annual",
+      "canonical_name": "流年",
+      "concept_type": "time_system",
+      "aliases": [
+        "年运"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.time.luck-pillar",
+        "bazi.time.timing"
+      ],
+      "stable_summary": "用于表示具体公历年份对应干支及其分析上下文的时间层级。"
+    },
+    {
+      "concept_id": "bazi.time.start",
+      "canonical_name": "起运",
+      "concept_type": "time_system",
+      "aliases": [
+        "起运岁数",
+        "交运"
+      ],
+      "parent_id": "bazi.time.luck-pillar",
+      "related_concept_ids": [
+        "bazi.time.luck-pillar"
+      ],
+      "stable_summary": "确定个人大运序列开始时间的计算过程。"
+    },
+    {
+      "concept_id": "bazi.time.timing",
+      "canonical_name": "应期",
+      "concept_type": "time_system",
+      "aliases": [
+        "应事时间"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.time.luck-pillar",
+        "bazi.time.annual"
+      ],
+      "stable_summary": "将命盘关系放入大运、流年等时间上下文进行观察的分析概念。"
+    },
+    {
+      "concept_id": "bazi.field.health",
+      "canonical_name": "健康",
+      "concept_type": "life_domain",
+      "aliases": [
+        "身体健康",
+        "体质"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.field.career",
+        "bazi.field.wealth",
+        "bazi.field.relationship",
+        "bazi.field.social",
+        "bazi.field.life-rhythm"
+      ],
+      "stable_summary": "面向产品组织解释时使用的人生领域标签，不等同于医学诊断。"
+    },
+    {
+      "concept_id": "bazi.field.personality",
+      "canonical_name": "性格",
+      "concept_type": "life_domain",
+      "aliases": [
+        "性情",
+        "性格倾向",
+        "人格特点"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.state.strength",
+        "bazi.system.ten-gods",
+        "bazi.system.pattern"
+      ],
+      "stable_summary": "面向产品组织传统性情材料时使用的人生领域标签，不等同于心理测量或人格诊断。"
+    },
+    {
+      "concept_id": "bazi.field.career",
+      "canonical_name": "事业",
+      "concept_type": "life_domain",
+      "aliases": [
+        "职业",
+        "事业发展"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.field.wealth"
+      ],
+      "stable_summary": "面向产品组织职业与事业相关材料时使用的人生领域标签。"
+    },
+    {
+      "concept_id": "bazi.field.wealth",
+      "canonical_name": "财富",
+      "concept_type": "life_domain",
+      "aliases": [
+        "财运",
+        "现金流"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.tengod.wealth-group",
+        "bazi.field.career"
+      ],
+      "stable_summary": "面向产品组织财富相关材料时使用的人生领域标签。"
+    },
+    {
+      "concept_id": "bazi.field.relationship",
+      "canonical_name": "情感",
+      "concept_type": "life_domain",
+      "aliases": [
+        "感情",
+        "婚恋",
+        "情感关系"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.shensha.peach"
+      ],
+      "stable_summary": "面向产品组织情感与亲密关系相关材料时使用的人生领域标签。"
+    },
+    {
+      "concept_id": "bazi.field.social",
+      "canonical_name": "人际/贵人",
+      "concept_type": "life_domain",
+      "aliases": [
+        "人际关系",
+        "贵人",
+        "人际与贵人"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.shensha.tianyi",
+        "bazi.shensha.taiji"
+      ],
+      "stable_summary": "面向产品组织人际关系和贵人类材料时使用的人生领域标签。"
+    },
+    {
+      "concept_id": "bazi.field.life-rhythm",
+      "canonical_name": "人生节奏",
+      "concept_type": "life_domain",
+      "aliases": [
+        "关键转折",
+        "人生阶段"
+      ],
+      "parent_id": null,
+      "related_concept_ids": [
+        "bazi.time.luck-pillar",
+        "bazi.time.annual",
+        "bazi.time.timing"
+      ],
+      "stable_summary": "面向产品组织阶段、转折与时间层级材料时使用的人生领域标签。"
+    },
+    {
+      "concept_id": "bazi.relationship.trine",
+      "canonical_name": "地支三合",
+      "concept_type": "stem_branch_relation",
+      "aliases": [
+        "三合",
+        "三合局"
+      ],
+      "parent_id": "bazi.relationship.combine",
+      "related_concept_ids": [
+        "bazi.relationship.branch-six-combine",
+        "bazi.relationship.directional"
+      ],
+      "stable_summary": "十二地支按四组三支组合定义的关系类别。"
+    },
+    {
+      "concept_id": "bazi.relationship.directional",
+      "canonical_name": "地支三会",
+      "concept_type": "stem_branch_relation",
+      "aliases": [
+        "三会",
+        "方局"
+      ],
+      "parent_id": "bazi.relationship.combine",
+      "related_concept_ids": [
+        "bazi.relationship.trine",
+        "bazi.object.month-command"
+      ],
+      "stable_summary": "十二地支按四组季节方位组合定义的关系类别。"
+    },
+    {
+      "concept_id": "bazi.technique.de-ling",
+      "canonical_name": "得令",
+      "concept_type": "analysis_technique",
+      "aliases": [
+        "当令",
+        "得月令"
+      ],
+      "parent_id": "bazi.state.strength",
+      "related_concept_ids": [
+        "bazi.object.month-command",
+        "bazi.technique.rooting",
+        "bazi.technique.de-shi"
+      ],
+      "stable_summary": "分析某一五行或日主与月令、司令关系时使用的条件标签。"
+    },
+    {
+      "concept_id": "bazi.technique.de-shi",
+      "canonical_name": "得势",
+      "concept_type": "analysis_technique",
+      "aliases": [
+        "成势",
+        "党众"
+      ],
+      "parent_id": "bazi.state.strength",
+      "related_concept_ids": [
+        "bazi.technique.de-ling",
+        "bazi.technique.de-di",
+        "bazi.technique.rooting"
+      ],
+      "stable_summary": "分析盘中同类、生扶或整体气势是否形成支持时使用的条件标签。"
+    },
+    {
+      "concept_id": "bazi.state.strong",
+      "canonical_name": "身强",
+      "concept_type": "strength_state",
+      "aliases": [
+        "日主强",
+        "身旺"
+      ],
+      "parent_id": "bazi.state.strength",
+      "related_concept_ids": [
+        "bazi.state.weak",
+        "bazi.technique.de-ling",
+        "bazi.technique.rooting"
+      ],
+      "stable_summary": "旺衰分析中表示日主获得较强支持的分析状态；具体判定必须声明采用的规则体系。"
+    },
+    {
+      "concept_id": "bazi.state.weak",
+      "canonical_name": "身弱",
+      "concept_type": "strength_state",
+      "aliases": [
+        "日主弱",
+        "身衰"
+      ],
+      "parent_id": "bazi.state.strength",
+      "related_concept_ids": [
+        "bazi.state.strong",
+        "bazi.object.month-command",
+        "bazi.technique.rooting"
+      ],
+      "stable_summary": "旺衰分析中表示日主获得支持较少或受制较多的分析状态；具体判定必须声明采用的规则体系。"
+    },
+    {
+      "concept_id": "bazi.pattern.established",
+      "canonical_name": "成格",
+      "concept_type": "pattern_state",
+      "aliases": [
+        "格成",
+        "成局"
+      ],
+      "parent_id": "bazi.system.pattern",
+      "related_concept_ids": [
+        "bazi.pattern.broken",
+        "bazi.object.month-command",
+        "bazi.technique.revealing"
+      ],
+      "stable_summary": "在某一明确格局规则体系下，必要条件得到满足的状态标签。"
+    },
+    {
+      "concept_id": "bazi.pattern.broken",
+      "canonical_name": "破格",
+      "concept_type": "pattern_state",
+      "aliases": [
+        "格破",
+        "败格"
+      ],
+      "parent_id": "bazi.system.pattern",
+      "related_concept_ids": [
+        "bazi.pattern.established",
+        "bazi.system.pattern"
+      ],
+      "stable_summary": "在某一明确格局规则体系下，存在破坏必要条件或未满足成立条件的状态标签。"
+    },
+    {
+      "concept_id": "bazi.shensha.xianchi",
+      "canonical_name": "咸池",
+      "concept_type": "shensha",
+      "aliases": [
+        "咸池桃花"
+      ],
+      "parent_id": "bazi.system.shensha",
+      "related_concept_ids": [
+        "bazi.shensha.peach"
+      ],
+      "stable_summary": "按特定地支分组查得的传统神煞名称；与桃花的同义或细分关系须按资料口径说明。"
+    },
+    {
+      "concept_id": "bazi.shensha.huagai",
+      "canonical_name": "华盖",
+      "concept_type": "shensha",
+      "aliases": [
+        "华盖星"
+      ],
+      "parent_id": "bazi.system.shensha",
+      "related_concept_ids": [
+        "bazi.shensha.travel-horse",
+        "bazi.time.annual"
+      ],
+      "stable_summary": "按地支三合分组的墓位查得的传统神煞名称。"
+    },
+    {
+      "concept_id": "bazi.shensha.jiesha",
+      "canonical_name": "劫煞",
+      "concept_type": "shensha",
+      "aliases": [
+        "劫杀"
+      ],
+      "parent_id": "bazi.system.shensha",
+      "related_concept_ids": [
+        "bazi.shensha.zaisha",
+        "bazi.time.annual"
+      ],
+      "stable_summary": "传统神煞体系中的查表名称；查法、锚点和解释应保留来源口径。"
+    },
+    {
+      "concept_id": "bazi.shensha.zaisha",
+      "canonical_name": "灾煞",
+      "concept_type": "shensha",
+      "aliases": [
+        "灾杀"
+      ],
+      "parent_id": "bazi.system.shensha",
+      "related_concept_ids": [
+        "bazi.shensha.jiesha",
+        "bazi.time.annual"
+      ],
+      "stable_summary": "传统神煞体系中的查表名称；查法、锚点和解释应保留来源口径。"
+    }
+  ]
+}

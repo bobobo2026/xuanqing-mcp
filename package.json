@@ -1,0 +1,67 @@
+{
+  "name": "xuanqing-mcp",
+  "version": "0.1.0",
+  "description": "Verifiable BaZi & Ziwei Dou Shu MCP Server, Agent Skill, Classical Provenance Auditor, and Ink Relation Poster Generator",
+  "type": "module",
+  "license": "MIT",
+  "author": "Xuanqing (bobobo2026)",
+  "homepage": "https://bobobo2026.github.io/xuanqing-mcp/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bobobo2026/xuanqing-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bobobo2026/xuanqing-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "bazi",
+    "ziwei",
+    "ziwei-doushu",
+    "four-pillars",
+    "chinese-astrology",
+    "agent-skill",
+    "claude-code",
+    "cursor",
+    "openclaw",
+    "provenance",
+    "anti-hallucination",
+    "true-solar-time"
+  ],
+  "bin": {
+    "xuanqing-mcp": "./bin/cli.mjs"
+  },
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "data/",
+    "skills/",
+    "LICENSE",
+    "LICENSE-DATA.md",
+    "README.md",
+    "README.zh-CN.md",
+    "README.zh-TW.md"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node bin/cli.mjs",
+    "test": "node --test test/*.test.mjs",
+    "audit:public": "node scripts/privacy-audit.mjs",
+    "build:playground": "node scripts/build-playground.mjs",
+    "verify": "npm run audit:public && npm test && npm run build:playground"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.24.0",
+    "@openfate/bazi-engine": "^1.1.2",
+    "@openfate/true-solar-time": "^4.0.2",
+    "iztro": "2.6.0",
+    "zod": "^3.24.2"
+  }
+}

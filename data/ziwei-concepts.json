@@ -1,0 +1,504 @@
+{
+  "schema_version": "xuanqing.tianji-public-concepts.v1",
+  "domain_id": "tianji",
+  "concepts": [
+    {
+      "concept_id": "tianji.star.main-group",
+      "canonical_name": "十四主星",
+      "concept_type": "star_group",
+      "aliases": [
+        "十四正曜",
+        "十四颗主星",
+        "主星",
+        "正曜"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.ziwei",
+      "canonical_name": "紫微",
+      "concept_type": "main_star",
+      "aliases": [
+        "紫微星",
+        "紫薇",
+        "紫薇星"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.tianji",
+      "canonical_name": "天机",
+      "concept_type": "main_star",
+      "aliases": [
+        "天机星",
+        "天機",
+        "天機星"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.taiyang",
+      "canonical_name": "太阳",
+      "concept_type": "main_star",
+      "aliases": [
+        "太阳星",
+        "太陽",
+        "太陽星"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.wuqu",
+      "canonical_name": "武曲",
+      "concept_type": "main_star",
+      "aliases": [
+        "武曲星"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.tiantong",
+      "canonical_name": "天同",
+      "concept_type": "main_star",
+      "aliases": [
+        "天同星"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.lianzhen",
+      "canonical_name": "廉贞",
+      "concept_type": "main_star",
+      "aliases": [
+        "廉贞星",
+        "廉貞",
+        "廉貞星"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.tianfu",
+      "canonical_name": "天府",
+      "concept_type": "main_star",
+      "aliases": [
+        "天府星"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.taiyin",
+      "canonical_name": "太阴",
+      "concept_type": "main_star",
+      "aliases": [
+        "太阴星",
+        "太陰",
+        "太陰星"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.tanlang",
+      "canonical_name": "贪狼",
+      "concept_type": "main_star",
+      "aliases": [
+        "贪狼星",
+        "貪狼",
+        "貪狼星"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.jumen",
+      "canonical_name": "巨门",
+      "concept_type": "main_star",
+      "aliases": [
+        "巨门星",
+        "巨門",
+        "巨門星"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.tianxiang",
+      "canonical_name": "天相",
+      "concept_type": "main_star",
+      "aliases": [
+        "天相星"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.tianliang",
+      "canonical_name": "天梁",
+      "concept_type": "main_star",
+      "aliases": [
+        "天梁星",
+        "天良",
+        "天良星"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.qisha",
+      "canonical_name": "七杀",
+      "concept_type": "main_star",
+      "aliases": [
+        "七杀星",
+        "七殺",
+        "七殺星"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.pojun",
+      "canonical_name": "破军",
+      "concept_type": "main_star",
+      "aliases": [
+        "破军星",
+        "破軍",
+        "破軍星"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.auspicious-six",
+      "canonical_name": "六吉星",
+      "concept_type": "star_group",
+      "aliases": [
+        "六吉",
+        "六吉曜"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.zuofu",
+      "canonical_name": "左辅",
+      "concept_type": "auxiliary_star",
+      "aliases": [
+        "左辅星",
+        "左輔",
+        "左輔星"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.youbi",
+      "canonical_name": "右弼",
+      "concept_type": "auxiliary_star",
+      "aliases": [
+        "右弼星"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.wenchang",
+      "canonical_name": "文昌",
+      "concept_type": "auxiliary_star",
+      "aliases": [
+        "文昌星"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.wenqu",
+      "canonical_name": "文曲",
+      "concept_type": "auxiliary_star",
+      "aliases": [
+        "文曲星"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.tiankui",
+      "canonical_name": "天魁",
+      "concept_type": "auxiliary_star",
+      "aliases": [
+        "天魁星"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.tianyue",
+      "canonical_name": "天钺",
+      "concept_type": "auxiliary_star",
+      "aliases": [
+        "天钺星",
+        "天鉞",
+        "天鉞星"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.lucun",
+      "canonical_name": "禄存",
+      "concept_type": "auxiliary_star",
+      "aliases": [
+        "禄存星",
+        "祿存",
+        "祿存星"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.tianma",
+      "canonical_name": "天马",
+      "concept_type": "auxiliary_star",
+      "aliases": [
+        "天马星",
+        "天馬",
+        "天馬星"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.malefic-six",
+      "canonical_name": "六煞星",
+      "concept_type": "star_group",
+      "aliases": [
+        "六煞",
+        "六煞曜"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.qingyang",
+      "canonical_name": "擎羊",
+      "concept_type": "auxiliary_star",
+      "aliases": [
+        "擎羊星",
+        "羊刃"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.tuoluo",
+      "canonical_name": "陀罗",
+      "concept_type": "auxiliary_star",
+      "aliases": [
+        "陀罗星",
+        "陀羅",
+        "陀羅星"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.huoxing",
+      "canonical_name": "火星",
+      "concept_type": "auxiliary_star",
+      "aliases": []
+    },
+    {
+      "concept_id": "tianji.star.lingxing",
+      "canonical_name": "铃星",
+      "concept_type": "auxiliary_star",
+      "aliases": [
+        "鈴星"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.dikong",
+      "canonical_name": "地空",
+      "concept_type": "auxiliary_star",
+      "aliases": [
+        "天空",
+        "空星"
+      ]
+    },
+    {
+      "concept_id": "tianji.star.dijie",
+      "canonical_name": "地劫",
+      "concept_type": "auxiliary_star",
+      "aliases": [
+        "劫星"
+      ]
+    },
+    {
+      "concept_id": "tianji.palace.twelve-group",
+      "canonical_name": "十二宫",
+      "concept_type": "palace_group",
+      "aliases": [
+        "十二垣",
+        "十二宮"
+      ]
+    },
+    {
+      "concept_id": "tianji.palace.life",
+      "canonical_name": "命宫",
+      "concept_type": "palace",
+      "aliases": [
+        "命宮",
+        "坐命",
+        "守命",
+        "安命"
+      ]
+    },
+    {
+      "concept_id": "tianji.palace.siblings",
+      "canonical_name": "兄弟宫",
+      "concept_type": "palace",
+      "aliases": [
+        "兄弟宮",
+        "兄弟"
+      ]
+    },
+    {
+      "concept_id": "tianji.palace.spouse",
+      "canonical_name": "夫妻宫",
+      "concept_type": "palace",
+      "aliases": [
+        "夫妻宮",
+        "夫妻"
+      ]
+    },
+    {
+      "concept_id": "tianji.palace.children",
+      "canonical_name": "子女宫",
+      "concept_type": "palace",
+      "aliases": [
+        "子女宮",
+        "子女"
+      ]
+    },
+    {
+      "concept_id": "tianji.palace.wealth",
+      "canonical_name": "财帛宫",
+      "concept_type": "palace",
+      "aliases": [
+        "財帛宮",
+        "财帛",
+        "財帛"
+      ]
+    },
+    {
+      "concept_id": "tianji.palace.health",
+      "canonical_name": "疾厄宫",
+      "concept_type": "palace",
+      "aliases": [
+        "疾厄宮",
+        "疾厄"
+      ]
+    },
+    {
+      "concept_id": "tianji.palace.travel",
+      "canonical_name": "迁移宫",
+      "concept_type": "palace",
+      "aliases": [
+        "遷移宮",
+        "迁移",
+        "遷移"
+      ]
+    },
+    {
+      "concept_id": "tianji.palace.friends",
+      "canonical_name": "交友宫",
+      "concept_type": "palace",
+      "aliases": [
+        "交友宮",
+        "仆役宫",
+        "僕役宮",
+        "奴仆宫",
+        "奴僕宮"
+      ]
+    },
+    {
+      "concept_id": "tianji.palace.career",
+      "canonical_name": "官禄宫",
+      "concept_type": "palace",
+      "aliases": [
+        "官祿宮",
+        "官禄",
+        "官祿",
+        "事业宫",
+        "事業宮"
+      ]
+    },
+    {
+      "concept_id": "tianji.palace.property",
+      "canonical_name": "田宅宫",
+      "concept_type": "palace",
+      "aliases": [
+        "田宅宮",
+        "田宅"
+      ]
+    },
+    {
+      "concept_id": "tianji.palace.wellbeing",
+      "canonical_name": "福德宫",
+      "concept_type": "palace",
+      "aliases": [
+        "福德宮",
+        "福德"
+      ]
+    },
+    {
+      "concept_id": "tianji.palace.parents",
+      "canonical_name": "父母宫",
+      "concept_type": "palace",
+      "aliases": [
+        "父母宮",
+        "父母"
+      ]
+    },
+    {
+      "concept_id": "tianji.chart.body-palace",
+      "canonical_name": "身宫",
+      "concept_type": "chart_marker",
+      "aliases": [
+        "身宮"
+      ]
+    },
+    {
+      "concept_id": "tianji.transformation.four-group",
+      "canonical_name": "四化",
+      "concept_type": "transformation_group",
+      "aliases": [
+        "四化星",
+        "四化曜"
+      ]
+    },
+    {
+      "concept_id": "tianji.transformation.lu",
+      "canonical_name": "化禄",
+      "concept_type": "transformation",
+      "aliases": [
+        "化祿",
+        "禄",
+        "祿"
+      ]
+    },
+    {
+      "concept_id": "tianji.transformation.quan",
+      "canonical_name": "化权",
+      "concept_type": "transformation",
+      "aliases": [
+        "化權",
+        "权",
+        "權"
+      ]
+    },
+    {
+      "concept_id": "tianji.transformation.ke",
+      "canonical_name": "化科",
+      "concept_type": "transformation",
+      "aliases": [
+        "科"
+      ]
+    },
+    {
+      "concept_id": "tianji.transformation.ji",
+      "canonical_name": "化忌",
+      "concept_type": "transformation",
+      "aliases": [
+        "忌"
+      ]
+    },
+    {
+      "concept_id": "tianji.attribute.brightness",
+      "canonical_name": "星曜亮度",
+      "concept_type": "star_attribute",
+      "aliases": [
+        "庙旺利陷",
+        "廟旺利陷",
+        "庙旺",
+        "廟旺",
+        "亮度"
+      ]
+    },
+    {
+      "concept_id": "tianji.relation.sanfang-sizheng",
+      "canonical_name": "三方四正",
+      "concept_type": "palace_relation",
+      "aliases": [
+        "三方",
+        "四正",
+        "三合方"
+      ]
+    },
+    {
+      "concept_id": "tianji.configuration.single-star",
+      "canonical_name": "单星",
+      "concept_type": "star_configuration",
+      "aliases": [
+        "单守",
+        "独守",
+        "一曜",
+        "單星",
+        "單守",
+        "獨守"
+      ]
+    }
+  ]
+}

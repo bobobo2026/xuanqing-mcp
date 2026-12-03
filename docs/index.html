@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Xuanqing MCP — Verifiable BaZi &amp; Ziwei Interactive Playground</title>
+<meta name="description" content="Zero charting hallucination + zero fabricated citations. Interactive Playground for xuanqing-mcp (BaZi & Ziwei Dou Shu MCP Server, Agent Skill, Classical Claim Verifier & Ink Relation Poster)." />
+<style>
+  :root {
+    --bg: #F5F0E6;
+    --surface: #FBF8F1;
+    --ink: #1B1917;
+    --muted: #6E655A;
+    --line: #DDD2BF;
+    --vermilion: #A63429;
+    --jade: #2D6A4F;
+    --gold: #B08946;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Segoe UI", sans-serif;
+    line-height: 1.6;
+  }
+  .serif { font-family: "Songti SC", "Noto Serif SC", Georgia, serif; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 28px 20px 64px; }
+  header.hero {
+    background: linear-gradient(135deg, #FBF8F1 0%, #EFE6D5 100%);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 32px 28px;
+    margin-bottom: 24px;
+    box-shadow: 0 12px 32px rgba(40, 28, 16, 0.06);
+  }
+  .kicker { font-size: 12px; letter-spacing: 0.16em; color: var(--gold); font-weight: 700; text-transform: uppercase; }
+  h1 { margin: 8px 0 10px; font-size: 32px; line-height: 1.25; }
+  .lead { margin: 0 0 18px; color: #4A433B; font-size: 15.5px; max-width: 780px; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 9px 16px; border-radius: 8px; font-size: 13.5px; font-weight: 600;
+    text-decoration: none; border: 1px solid var(--line); cursor: pointer;
+    background: #fff; color: var(--ink);
+  }
+  .btn-primary { background: var(--vermilion); border-color: var(--vermilion); color: #fff; }
+  .btn-jade { background: var(--jade); border-color: var(--jade); color: #fff; }
+  .stats-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 22px;
+  }
+  .stat-card {
+    background: rgba(255,255,255,0.72); border: 1px solid var(--line);
+    border-radius: 10px; padding: 12px 14px;
+  }
+  .stat-num { font-size: 24px; font-weight: 800; color: var(--vermilion); }
+  .stat-label { font-size: 12px; color: var(--muted); }
+  .section {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 14px; padding: 22px 24px; margin-bottom: 22px;
+  }
+  .section h2 { margin: 0 0 6px; font-size: 20px; }
+  .section p.sub { margin: 0 0 16px; color: var(--muted); font-size: 13.5px; }
+  .search-row { display: flex; gap: 10px; margin-bottom: 12px; }
+  .search-row input {
+    flex: 1; padding: 10px 14px; border-radius: 8px; border: 1px solid #CBBFA9;
+    font-size: 14.5px; background: #fff; color: var(--ink);
+  }
+  .chip-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+  .chip {
+    padding: 5px 11px; border-radius: 99px; font-size: 12.5px; cursor: pointer;
+    border: 1px solid #D4C8B3; background: #F5EFE3; color: #4A4238;
+  }
+  .chip:hover, .chip.active { background: var(--vermilion); color: #fff; border-color: var(--vermilion); }
+  .verdict-box {
+    border-radius: 10px; padding: 14px 16px; margin-bottom: 14px; font-size: 13.5px;
+  }
+  .verdict-contradiction { background: #FDECE8; border: 1px solid #E5A99E; color: #7F1D1D; }
+  .verdict-conflict { background: #FEF6E4; border: 1px solid #E5C88B; color: #6B4710; }
+  .verdict-verified { background: #EAF5EE; border: 1px solid #A4D2B5; color: #1E4D36; }
+  .verdict-unverified { background: #F1EFEA; border: 1px solid #D3CCC0; color: #524B42; }
+  .result-card {
+    background: #fff; border: 1px solid var(--line); border-radius: 10px;
+    padding: 12px 14px; margin-bottom: 10px;
+  }
+  .result-title { font-weight: 700; font-size: 14px; margin-bottom: 4px; }
+  .result-excerpt { font-size: 13.5px; color: #2D2924; margin: 4px 0 6px; }
+  .result-meta { font-size: 11.5px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 10px; }
+  .result-meta a { color: var(--gold); text-decoration: none; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+  .tab {
+    padding: 8px 14px; border-radius: 8px; border: 1px solid var(--line);
+    background: #F4EEE2; cursor: pointer; font-size: 13px; font-weight: 600;
+  }
+  .tab.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .poster-frame {
+    width: 100%; height: 920px; border: 1px solid var(--line);
+    border-radius: 10px; background: #EFE8D8;
+  }
+  pre.code {
+    background: #1C1917; color: #F5F0E6; padding: 14px 16px; border-radius: 10px;
+    overflow-x: auto; font-size: 12.5px; line-height: 1.5;
+  }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 760px) {
+    .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    .grid-2 { grid-template-columns: 1fr; }
+    .poster-frame { height: 680px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="kicker">XUANQING OPEN-SOURCE MATRIX · ZERO HALLUCINATION²</div>
+    <h1 class="serif">玄清 MCP &amp; Agent Skill · 可审计八字 / 紫微双引擎</h1>
+    <p class="lead">
+      市面上大多数命理 Skill 只解决了「排盘算错」，却放任大模型继续「伪造古籍引文」和「流派和稀泥」。
+      <strong>xuanqing-mcp</strong> 建立双防线：确定性双引擎 + 真太阳时跨时辰预警 + 278 条维基文库 CC BY-SA 4.0 原典验真 + 四层防幻觉审计。
+    </p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://github.com/bobobo2026/xuanqing-mcp" target="_blank" rel="noreferrer">★ Star on GitHub</a>
+      <a class="btn btn-jade" href="https://spacebit.qzz.io/dao/guide" target="_blank" rel="noreferrer">在线体验完整版 · 道可道</a>
+      <a class="btn" href="https://github.com/bobobo2026/xuanqing-tianji-knowledge" target="_blank" rel="noreferrer">古籍语料与幻觉评测集</a>
+      <a class="btn" href="https://github.com/bobobo2026/evidence-distill" target="_blank" rel="noreferrer">通用蒸馏框架 evidence-distill</a>
+    </div>
+    <div class="stats-grid" id="stats-grid"></div>
+  </header>
+
+  <section class="section">
+    <h2 class="serif">1. 实时断语验真器（Classical Claim Verifier）</h2>
+    <p class="sub">输入任意命理断语或概念，即时核对确定性基础关系表、跨典籍冲突与维基文库 CC BY-SA 4.0 古籍短引文。点击下方预设示例体验拦截效果：</p>
+    <div class="search-row">
+      <input id="claim-input" type="text" value="子卯害" placeholder="试试：子卯害 / 墓库开库 / 杀印相生 / 贪狼化忌 / 命宫四化" />
+      <button class="btn btn-primary" id="claim-btn">核验出处</button>
+    </div>
+    <div class="chip-row" id="preset-chips"></div>
+    <div id="verify-output"></div>
+  </section>
+
+  <section class="section">
+    <h2 class="serif">2. 新中式水墨关系场 &amp; 紫微双盘海报预览</h2>
+    <p class="sub">由 <code>render_chart_poster</code> 工具零依赖生成的单文件 HTML/SVG 图笺（内置乌鲁木齐真太阳时跨时辰案例、北京双盘案例、立春换年案例）：</p>
+    <div class="tabs" id="demo-tabs"></div>
+    <div id="demo-meta" style="font-size:13px;color:var(--muted);margin-bottom:10px;"></div>
+    <iframe id="poster-frame" class="poster-frame" title="Xuanqing Ink Chart Poster"></iframe>
+  </section>
+
+  <section class="section">
+    <h2 class="serif">3. 30 秒接入 Claude / Cursor / OpenClaw</h2>
+    <div class="grid-2">
+      <div>
+        <h3 style="margin:0 0 6px;font-size:15px;">MCP Server（Claude Desktop / Cursor / Cline）</h3>
+        <pre class="code">{
+  "mcpServers": {
+    "xuanqing": {
+      "command": "npx",
+      "args": ["-y", "github:bobobo2026/xuanqing-mcp"]
+    }
+  }
+}</pre>
+      </div>
+      <div>
+        <h3 style="margin:0 0 6px;font-size:15px;">Agent Skill &amp; CLI（Claude Code / OpenClaw）</h3>
+        <pre class="code"># Install Agent Skill (skills.sh)
+npx skills add https://github.com/bobobo2026/xuanqing-mcp --skill xuanqing-fate
+
+# Or run CLI directly
+npx -y github:bobobo2026/xuanqing-mcp verify "子卯害"
+npx -y github:bobobo2026/xuanqing-mcp poster --date 1990-05-15 --time 14:30 --gender male --city 乌鲁木齐 --out chart.html</pre>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script src="./playground-data.js"></script>
+<script>
+(function () {
+  const DATA = window.XUANQING_PLAYGROUND;
+  if (!DATA) return;
+
+  // Render stats
+  const stats = [
+    [DATA.stats.total_excerpts, "维基文库 CC BY-SA 短引文（八字+紫微 8 卷）"],
+    [DATA.stats.concepts, "双体系稳定标准概念 ID"],
+    [DATA.stats.reference_tables, "确定性基础查表与来源化框架"],
+    ["4-Tier", "事实 / 原文 / 推演 / 未确认 审计门禁"],
+  ];
+  document.getElementById("stats-grid").innerHTML = stats
+    .map(([n, l]) => `<div class="stat-card"><div class="stat-num">${n}</div><div class="stat-label">${l}</div></div>`)
+    .join("");
+
+  // Branch truth map for client-side live checks
+  const TRUTH = {
+    六冲: [["子","午"],["丑","未"],["寅","申"],["卯","酉"],["辰","戌"],["巳","亥"]],
+    六合: [["子","丑"],["寅","亥"],["卯","戌"],["辰","酉"],["巳","申"],["午","未"]],
+    相刑: [["寅","巳"],["巳","申"],["寅","申"],["丑","戌"],["戌","未"],["丑","未"],["子","卯"],["辰","辰"],["午","午"],["酉","酉"],["亥","亥"]],
+    相害: [["子","未"],["丑","午"],["寅","巳"],["卯","辰"],["申","亥"],["酉","戌"]],
+    相破: [["子","酉"],["丑","辰"],["寅","亥"],["卯","午"],["巳","申"],["未","戌"]],
+  };
+  const RELS = [
+    ["六冲", /([子丑寅卯辰巳午未申酉戌亥])([子丑寅卯辰巳午未申酉戌亥])(?:六?冲|相冲)/],
+    ["六合", /([子丑寅卯辰巳午未申酉戌亥])([子丑寅卯辰巳午未申酉戌亥])(?:六?合|相合)/],
+    ["相刑", /([子丑寅卯辰巳午未申酉戌亥])([子丑寅卯辰巳午未申酉戌亥])(?:相?刑|自刑)/],
+    ["相害", /([子丑寅卯辰巳午未申酉戌亥])([子丑寅卯辰巳午未申酉戌亥])(?:六?害|相害|相穿|穿)/],
+    ["相破", /([子丑寅卯辰巳午未申酉戌亥])([子丑寅卯辰巳午未申酉戌亥])(?:六?破|相破)/],
+  ];
+
+  function esc(s) {
+    return String(s ?? "").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;");
+  }
+
+  function runVerify(query) {
+    const q = query.trim();
+    const out = document.getElementById("verify-output");
+    if (!q) { out.innerHTML = ""; return; }
+
+    // Check precomputed first
+    if (DATA.preset_verifications[q]) {
+      renderVerificationResult(DATA.preset_verifications[q]);
+      return;
+    }
+
+    // Live client-side check
+    let relCheck = { detected: false };
+    for (const [key, rx] of RELS) {
+      const m = q.replace(/\s+/g, "").match(rx);
+      if (m) {
+        const [, a, b] = m;
+        const actual = Object.entries(TRUTH)
+          .filter(([, pairs]) => pairs.some(([x, y]) => (x===a&&y===b)||(x===b&&y===a)))
+          .map(([k]) => k);
+        const valid = actual.includes(key);
+        relCheck = {
+          detected: true,
+          is_valid: valid,
+          explanation: valid
+            ? `基础地支关系表确认：${a}${b}确属${key}（仅检测出现，不自动判定合化成功）。`
+            : `【基础表核验拦截】「${a}${b}${key}」不符合标准地支关系表！${a}与${b}的实际基础关系为：${actual.length ? actual.join("、") : "无直接合冲刑害破关系"}。`,
+        };
+        break;
+      }
+    }
+
+    const norm = q.replace(/\s+/g, "").toLowerCase();
+    const hits = DATA.entries
+      .filter((e) => `${e.t} ${e.x} ${e.c.join(" ")}`.toLowerCase().includes(norm))
+      .slice(0, 6)
+      .map((e) => ({
+        entry_id: e.id,
+        title: e.t,
+        excerpt: e.x,
+        source: { attribution: e.a, url: e.u, license: "CC BY-SA 4.0" },
+      }));
+
+    const status = relCheck.detected && !relCheck.is_valid
+      ? "table_contradiction"
+      : hits.length ? "verified_excerpt" : "unverified_in_public_corpus";
+
+    renderVerificationResult({
+      query: q,
+      status,
+      deterministic_table_check: relCheck,
+      conflicts: [],
+      classical_excerpts: hits,
+      boundary_note: status === "unverified_in_public_corpus"
+        ? "当前公开 CC BY-SA 4.0 古籍快照未命中该断语。严禁 AI 自行补编古籍出处。"
+        : "维基文库 CC BY-SA 4.0 短引文（≤180 字），供核验出处与传统文化研究。",
+    });
+  }
+
+  function renderVerificationResult(res) {
+    const out = document.getElementById("verify-output");
+    const cls =
+      res.status === "table_contradiction" ? "verdict-contradiction" :
+      res.status === "conflict_detected" ? "verdict-conflict" :
+      res.status === "verified_excerpt" ? "verdict-verified" : "verdict-unverified";
+    const statusLabel = {
+      table_contradiction: "⛔ 确定性基础表拦截（发现事实错误）",
+      conflict_detected: "⚖ 检测到跨典籍流派分歧（并列呈现双方观点）",
+      verified_excerpt: "✅ 已命中维基文库 CC BY-SA 4.0 古籍短引文",
+      unverified_in_public_corpus: "ℹ 当前公开快照无法证实（拒绝幻觉补编）",
+    }[res.status] || res.status;
+
+    let html = `<div class="verdict-box ${cls}"><strong>${statusLabel}</strong>`;
+    if (res.deterministic_table_check?.detected) {
+      html += `<div style="margin-top:6px">${esc(res.deterministic_table_check.explanation)}</div>`;
+    }
+    html += `<div style="margin-top:6px;font-size:12.5px;opacity:0.9">${esc(res.boundary_note)}</div></div>`;
+
+    if (res.conflicts?.length) {
+      for (const cf of res.conflicts) {
+        html += `<div class="result-card" style="border-left:4px solid var(--gold)">
+          <div class="result-title">跨典籍冲突 · ${esc(cf.description)}</div>
+          ${(cf.positions || []).map((p) => `<div class="result-excerpt">• <strong>${esc(p.tradition_id)}</strong>：${esc(p.text)}</div>`).join("")}
+          <div class="result-meta"><span>处理原则：${esc(cf.resolution_guidance)}</span></div>
+        </div>`;
+      }
+    }
+
+    for (const ex of res.classical_excerpts || []) {
+      html += `<div class="result-card">
+        <div class="result-title">${esc(ex.title)}</div>
+        <div class="result-excerpt serif">「${esc(ex.excerpt)}」</div>
+        <div class="result-meta">
+          <span>entry_id: <code>${esc(ex.entry_id)}</code></span>
+          <span>${esc(ex.source.attribution)}</span>
+          <a href="${esc(ex.source.url)}" target="_blank" rel="noreferrer">打开维基文库原文 ↗</a>
+        </div>
+      </div>`;
+    }
+    out.innerHTML = html;
+  }
+
+  // Preset chips
+  const chipsEl = document.getElementById("preset-chips");
+  const presetKeys = Object.keys(DATA.preset_verifications);
+  chipsEl.innerHTML = presetKeys.map((k, i) => `<button class="chip ${i===0?"active":""}" data-q="${esc(k)}">${esc(k)}</button>`).join("");
+  chipsEl.addEventListener("click", (e) => {
+    const btn = e.target.closest(".chip");
+    if (!btn) return;
+    chipsEl.querySelectorAll(".chip").forEach((c) => c.classList.remove("active"));
+    btn.classList.add("active");
+    document.getElementById("claim-input").value = btn.dataset.q;
+    runVerify(btn.dataset.q);
+  });
+  document.getElementById("claim-btn").addEventListener("click", () => runVerify(document.getElementById("claim-input").value));
+  document.getElementById("claim-input").addEventListener("keydown", (e) => { if (e.key === "Enter") runVerify(e.target.value); });
+  runVerify("子卯害");
+
+  // Demo poster tabs
+  const tabsEl = document.getElementById("demo-tabs");
+  const frameEl = document.getElementById("poster-frame");
+  const metaEl = document.getElementById("demo-meta");
+  function selectDemo(idx) {
+    const d = DATA.demos[idx];
+    tabsEl.querySelectorAll(".tab").forEach((t, i) => t.classList.toggle("active", i === idx));
+    metaEl.textContent = `${d.subtitle} · 四柱：${d.bazi_summary.four_pillars} · 紫微：${d.ziwei_summary.five_elements_class}（${d.ziwei_summary.life_palace}）`;
+    frameEl.srcdoc = d.poster_html;
+  }
+  tabsEl.innerHTML = DATA.demos.map((d, i) => `<button class="tab ${i===0?"active":""}" data-i="${i}">${esc(d.title)}</button>`).join("");
+  tabsEl.addEventListener("click", (e) => {
+    const btn = e.target.closest(".tab");
+    if (btn) selectDemo(Number(btn.dataset.i));
+  });
+  selectDemo(0);
+})();
+</script>
+</body>
+</html>

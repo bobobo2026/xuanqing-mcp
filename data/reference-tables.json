@@ -1,0 +1,2400 @@
+{
+  "schema_version": "xuanqing.public-reference-tables.v1",
+  "generated_from": {
+    "bazi_engine": "1.1.2",
+    "lunar_javascript": "1.7.7"
+  },
+  "tables": [
+    {
+      "table_id": "ref.heavenly-stems",
+      "title": "十天干基础表",
+      "concept_ids": [
+        "bazi.object.heavenly-stem"
+      ],
+      "data_kind": "deterministic_lookup",
+      "source_refs": [
+        {
+          "source_id": "src.openfate.bazi-engine.constants.v1.1.2",
+          "anchor": {
+            "kind": "line",
+            "line_start": 9,
+            "line_end": 78
+          },
+          "note": "OpenFate v1.1.2 干支五行、阴阳、藏干与主气常量"
+        }
+      ],
+      "entries": [
+        {
+          "stem": "甲",
+          "pinyin": "jia",
+          "element": "wood",
+          "polarity": "yang"
+        },
+        {
+          "stem": "乙",
+          "pinyin": "yi",
+          "element": "wood",
+          "polarity": "yin"
+        },
+        {
+          "stem": "丙",
+          "pinyin": "bing",
+          "element": "fire",
+          "polarity": "yang"
+        },
+        {
+          "stem": "丁",
+          "pinyin": "ding",
+          "element": "fire",
+          "polarity": "yin"
+        },
+        {
+          "stem": "戊",
+          "pinyin": "wu",
+          "element": "earth",
+          "polarity": "yang"
+        },
+        {
+          "stem": "己",
+          "pinyin": "ji",
+          "element": "earth",
+          "polarity": "yin"
+        },
+        {
+          "stem": "庚",
+          "pinyin": "geng",
+          "element": "metal",
+          "polarity": "yang"
+        },
+        {
+          "stem": "辛",
+          "pinyin": "xin",
+          "element": "metal",
+          "polarity": "yin"
+        },
+        {
+          "stem": "壬",
+          "pinyin": "ren",
+          "element": "water",
+          "polarity": "yang"
+        },
+        {
+          "stem": "癸",
+          "pinyin": "gui",
+          "element": "water",
+          "polarity": "yin"
+        }
+      ]
+    },
+    {
+      "table_id": "ref.earthly-branches",
+      "title": "十二地支、五行与藏干",
+      "concept_ids": [
+        "bazi.object.earthly-branch",
+        "bazi.object.hidden-stem"
+      ],
+      "data_kind": "deterministic_lookup",
+      "source_refs": [
+        {
+          "source_id": "src.openfate.bazi-engine.constants.v1.1.2",
+          "anchor": {
+            "kind": "line",
+            "line_start": 9,
+            "line_end": 78
+          },
+          "note": "OpenFate v1.1.2 干支五行、阴阳、藏干与主气常量"
+        }
+      ],
+      "entries": [
+        {
+          "branch": "子",
+          "element": "water",
+          "main_qi": "癸",
+          "hidden_stems": [
+            {
+              "stem": "癸",
+              "is_main": true
+            }
+          ]
+        },
+        {
+          "branch": "丑",
+          "element": "earth",
+          "main_qi": "己",
+          "hidden_stems": [
+            {
+              "stem": "己",
+              "is_main": true
+            },
+            {
+              "stem": "癸",
+              "is_main": false
+            },
+            {
+              "stem": "辛",
+              "is_main": false
+            }
+          ]
+        },
+        {
+          "branch": "寅",
+          "element": "wood",
+          "main_qi": "甲",
+          "hidden_stems": [
+            {
+              "stem": "甲",
+              "is_main": true
+            },
+            {
+              "stem": "丙",
+              "is_main": false
+            },
+            {
+              "stem": "戊",
+              "is_main": false
+            }
+          ]
+        },
+        {
+          "branch": "卯",
+          "element": "wood",
+          "main_qi": "乙",
+          "hidden_stems": [
+            {
+              "stem": "乙",
+              "is_main": true
+            }
+          ]
+        },
+        {
+          "branch": "辰",
+          "element": "earth",
+          "main_qi": "戊",
+          "hidden_stems": [
+            {
+              "stem": "戊",
+              "is_main": true
+            },
+            {
+              "stem": "乙",
+              "is_main": false
+            },
+            {
+              "stem": "癸",
+              "is_main": false
+            }
+          ]
+        },
+        {
+          "branch": "巳",
+          "element": "fire",
+          "main_qi": "丙",
+          "hidden_stems": [
+            {
+              "stem": "丙",
+              "is_main": true
+            },
+            {
+              "stem": "戊",
+              "is_main": false
+            },
+            {
+              "stem": "庚",
+              "is_main": false
+            }
+          ]
+        },
+        {
+          "branch": "午",
+          "element": "fire",
+          "main_qi": "丁",
+          "hidden_stems": [
+            {
+              "stem": "丁",
+              "is_main": true
+            },
+            {
+              "stem": "己",
+              "is_main": false
+            }
+          ]
+        },
+        {
+          "branch": "未",
+          "element": "earth",
+          "main_qi": "己",
+          "hidden_stems": [
+            {
+              "stem": "己",
+              "is_main": true
+            },
+            {
+              "stem": "丁",
+              "is_main": false
+            },
+            {
+              "stem": "乙",
+              "is_main": false
+            }
+          ]
+        },
+        {
+          "branch": "申",
+          "element": "metal",
+          "main_qi": "庚",
+          "hidden_stems": [
+            {
+              "stem": "庚",
+              "is_main": true
+            },
+            {
+              "stem": "壬",
+              "is_main": false
+            },
+            {
+              "stem": "戊",
+              "is_main": false
+            }
+          ]
+        },
+        {
+          "branch": "酉",
+          "element": "metal",
+          "main_qi": "辛",
+          "hidden_stems": [
+            {
+              "stem": "辛",
+              "is_main": true
+            }
+          ]
+        },
+        {
+          "branch": "戌",
+          "element": "earth",
+          "main_qi": "戊",
+          "hidden_stems": [
+            {
+              "stem": "戊",
+              "is_main": true
+            },
+            {
+              "stem": "辛",
+              "is_main": false
+            },
+            {
+              "stem": "丁",
+              "is_main": false
+            }
+          ]
+        },
+        {
+          "branch": "亥",
+          "element": "water",
+          "main_qi": "壬",
+          "hidden_stems": [
+            {
+              "stem": "壬",
+              "is_main": true
+            },
+            {
+              "stem": "甲",
+              "is_main": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "table_id": "ref.ten-gods.matrix",
+      "title": "日主—目标天干十神矩阵",
+      "concept_ids": [
+        "bazi.object.day-master",
+        "bazi.system.ten-gods"
+      ],
+      "data_kind": "deterministic_lookup",
+      "source_refs": [
+        {
+          "source_id": "src.openfate.bazi-engine.tengods.v1.1.2",
+          "anchor": {
+            "kind": "line",
+            "line_start": 6,
+            "line_end": 42
+          },
+          "note": "OpenFate v1.1.2 十神关系计算"
+        }
+      ],
+      "entries": [
+        {
+          "day_master": "甲",
+          "target_stem": "甲",
+          "ten_god": "比肩"
+        },
+        {
+          "day_master": "甲",
+          "target_stem": "乙",
+          "ten_god": "劫财"
+        },
+        {
+          "day_master": "甲",
+          "target_stem": "丙",
+          "ten_god": "食神"
+        },
+        {
+          "day_master": "甲",
+          "target_stem": "丁",
+          "ten_god": "伤官"
+        },
+        {
+          "day_master": "甲",
+          "target_stem": "戊",
+          "ten_god": "偏财"
+        },
+        {
+          "day_master": "甲",
+          "target_stem": "己",
+          "ten_god": "正财"
+        },
+        {
+          "day_master": "甲",
+          "target_stem": "庚",
+          "ten_god": "七杀"
+        },
+        {
+          "day_master": "甲",
+          "target_stem": "辛",
+          "ten_god": "正官"
+        },
+        {
+          "day_master": "甲",
+          "target_stem": "壬",
+          "ten_god": "偏印"
+        },
+        {
+          "day_master": "甲",
+          "target_stem": "癸",
+          "ten_god": "正印"
+        },
+        {
+          "day_master": "乙",
+          "target_stem": "甲",
+          "ten_god": "劫财"
+        },
+        {
+          "day_master": "乙",
+          "target_stem": "乙",
+          "ten_god": "比肩"
+        },
+        {
+          "day_master": "乙",
+          "target_stem": "丙",
+          "ten_god": "伤官"
+        },
+        {
+          "day_master": "乙",
+          "target_stem": "丁",
+          "ten_god": "食神"
+        },
+        {
+          "day_master": "乙",
+          "target_stem": "戊",
+          "ten_god": "正财"
+        },
+        {
+          "day_master": "乙",
+          "target_stem": "己",
+          "ten_god": "偏财"
+        },
+        {
+          "day_master": "乙",
+          "target_stem": "庚",
+          "ten_god": "正官"
+        },
+        {
+          "day_master": "乙",
+          "target_stem": "辛",
+          "ten_god": "七杀"
+        },
+        {
+          "day_master": "乙",
+          "target_stem": "壬",
+          "ten_god": "正印"
+        },
+        {
+          "day_master": "乙",
+          "target_stem": "癸",
+          "ten_god": "偏印"
+        },
+        {
+          "day_master": "丙",
+          "target_stem": "甲",
+          "ten_god": "偏印"
+        },
+        {
+          "day_master": "丙",
+          "target_stem": "乙",
+          "ten_god": "正印"
+        },
+        {
+          "day_master": "丙",
+          "target_stem": "丙",
+          "ten_god": "比肩"
+        },
+        {
+          "day_master": "丙",
+          "target_stem": "丁",
+          "ten_god": "劫财"
+        },
+        {
+          "day_master": "丙",
+          "target_stem": "戊",
+          "ten_god": "食神"
+        },
+        {
+          "day_master": "丙",
+          "target_stem": "己",
+          "ten_god": "伤官"
+        },
+        {
+          "day_master": "丙",
+          "target_stem": "庚",
+          "ten_god": "偏财"
+        },
+        {
+          "day_master": "丙",
+          "target_stem": "辛",
+          "ten_god": "正财"
+        },
+        {
+          "day_master": "丙",
+          "target_stem": "壬",
+          "ten_god": "七杀"
+        },
+        {
+          "day_master": "丙",
+          "target_stem": "癸",
+          "ten_god": "正官"
+        },
+        {
+          "day_master": "丁",
+          "target_stem": "甲",
+          "ten_god": "正印"
+        },
+        {
+          "day_master": "丁",
+          "target_stem": "乙",
+          "ten_god": "偏印"
+        },
+        {
+          "day_master": "丁",
+          "target_stem": "丙",
+          "ten_god": "劫财"
+        },
+        {
+          "day_master": "丁",
+          "target_stem": "丁",
+          "ten_god": "比肩"
+        },
+        {
+          "day_master": "丁",
+          "target_stem": "戊",
+          "ten_god": "伤官"
+        },
+        {
+          "day_master": "丁",
+          "target_stem": "己",
+          "ten_god": "食神"
+        },
+        {
+          "day_master": "丁",
+          "target_stem": "庚",
+          "ten_god": "正财"
+        },
+        {
+          "day_master": "丁",
+          "target_stem": "辛",
+          "ten_god": "偏财"
+        },
+        {
+          "day_master": "丁",
+          "target_stem": "壬",
+          "ten_god": "正官"
+        },
+        {
+          "day_master": "丁",
+          "target_stem": "癸",
+          "ten_god": "七杀"
+        },
+        {
+          "day_master": "戊",
+          "target_stem": "甲",
+          "ten_god": "七杀"
+        },
+        {
+          "day_master": "戊",
+          "target_stem": "乙",
+          "ten_god": "正官"
+        },
+        {
+          "day_master": "戊",
+          "target_stem": "丙",
+          "ten_god": "偏印"
+        },
+        {
+          "day_master": "戊",
+          "target_stem": "丁",
+          "ten_god": "正印"
+        },
+        {
+          "day_master": "戊",
+          "target_stem": "戊",
+          "ten_god": "比肩"
+        },
+        {
+          "day_master": "戊",
+          "target_stem": "己",
+          "ten_god": "劫财"
+        },
+        {
+          "day_master": "戊",
+          "target_stem": "庚",
+          "ten_god": "食神"
+        },
+        {
+          "day_master": "戊",
+          "target_stem": "辛",
+          "ten_god": "伤官"
+        },
+        {
+          "day_master": "戊",
+          "target_stem": "壬",
+          "ten_god": "偏财"
+        },
+        {
+          "day_master": "戊",
+          "target_stem": "癸",
+          "ten_god": "正财"
+        },
+        {
+          "day_master": "己",
+          "target_stem": "甲",
+          "ten_god": "正官"
+        },
+        {
+          "day_master": "己",
+          "target_stem": "乙",
+          "ten_god": "七杀"
+        },
+        {
+          "day_master": "己",
+          "target_stem": "丙",
+          "ten_god": "正印"
+        },
+        {
+          "day_master": "己",
+          "target_stem": "丁",
+          "ten_god": "偏印"
+        },
+        {
+          "day_master": "己",
+          "target_stem": "戊",
+          "ten_god": "劫财"
+        },
+        {
+          "day_master": "己",
+          "target_stem": "己",
+          "ten_god": "比肩"
+        },
+        {
+          "day_master": "己",
+          "target_stem": "庚",
+          "ten_god": "伤官"
+        },
+        {
+          "day_master": "己",
+          "target_stem": "辛",
+          "ten_god": "食神"
+        },
+        {
+          "day_master": "己",
+          "target_stem": "壬",
+          "ten_god": "正财"
+        },
+        {
+          "day_master": "己",
+          "target_stem": "癸",
+          "ten_god": "偏财"
+        },
+        {
+          "day_master": "庚",
+          "target_stem": "甲",
+          "ten_god": "偏财"
+        },
+        {
+          "day_master": "庚",
+          "target_stem": "乙",
+          "ten_god": "正财"
+        },
+        {
+          "day_master": "庚",
+          "target_stem": "丙",
+          "ten_god": "七杀"
+        },
+        {
+          "day_master": "庚",
+          "target_stem": "丁",
+          "ten_god": "正官"
+        },
+        {
+          "day_master": "庚",
+          "target_stem": "戊",
+          "ten_god": "偏印"
+        },
+        {
+          "day_master": "庚",
+          "target_stem": "己",
+          "ten_god": "正印"
+        },
+        {
+          "day_master": "庚",
+          "target_stem": "庚",
+          "ten_god": "比肩"
+        },
+        {
+          "day_master": "庚",
+          "target_stem": "辛",
+          "ten_god": "劫财"
+        },
+        {
+          "day_master": "庚",
+          "target_stem": "壬",
+          "ten_god": "食神"
+        },
+        {
+          "day_master": "庚",
+          "target_stem": "癸",
+          "ten_god": "伤官"
+        },
+        {
+          "day_master": "辛",
+          "target_stem": "甲",
+          "ten_god": "正财"
+        },
+        {
+          "day_master": "辛",
+          "target_stem": "乙",
+          "ten_god": "偏财"
+        },
+        {
+          "day_master": "辛",
+          "target_stem": "丙",
+          "ten_god": "正官"
+        },
+        {
+          "day_master": "辛",
+          "target_stem": "丁",
+          "ten_god": "七杀"
+        },
+        {
+          "day_master": "辛",
+          "target_stem": "戊",
+          "ten_god": "正印"
+        },
+        {
+          "day_master": "辛",
+          "target_stem": "己",
+          "ten_god": "偏印"
+        },
+        {
+          "day_master": "辛",
+          "target_stem": "庚",
+          "ten_god": "劫财"
+        },
+        {
+          "day_master": "辛",
+          "target_stem": "辛",
+          "ten_god": "比肩"
+        },
+        {
+          "day_master": "辛",
+          "target_stem": "壬",
+          "ten_god": "伤官"
+        },
+        {
+          "day_master": "辛",
+          "target_stem": "癸",
+          "ten_god": "食神"
+        },
+        {
+          "day_master": "壬",
+          "target_stem": "甲",
+          "ten_god": "食神"
+        },
+        {
+          "day_master": "壬",
+          "target_stem": "乙",
+          "ten_god": "伤官"
+        },
+        {
+          "day_master": "壬",
+          "target_stem": "丙",
+          "ten_god": "偏财"
+        },
+        {
+          "day_master": "壬",
+          "target_stem": "丁",
+          "ten_god": "正财"
+        },
+        {
+          "day_master": "壬",
+          "target_stem": "戊",
+          "ten_god": "七杀"
+        },
+        {
+          "day_master": "壬",
+          "target_stem": "己",
+          "ten_god": "正官"
+        },
+        {
+          "day_master": "壬",
+          "target_stem": "庚",
+          "ten_god": "偏印"
+        },
+        {
+          "day_master": "壬",
+          "target_stem": "辛",
+          "ten_god": "正印"
+        },
+        {
+          "day_master": "壬",
+          "target_stem": "壬",
+          "ten_god": "比肩"
+        },
+        {
+          "day_master": "壬",
+          "target_stem": "癸",
+          "ten_god": "劫财"
+        },
+        {
+          "day_master": "癸",
+          "target_stem": "甲",
+          "ten_god": "伤官"
+        },
+        {
+          "day_master": "癸",
+          "target_stem": "乙",
+          "ten_god": "食神"
+        },
+        {
+          "day_master": "癸",
+          "target_stem": "丙",
+          "ten_god": "正财"
+        },
+        {
+          "day_master": "癸",
+          "target_stem": "丁",
+          "ten_god": "偏财"
+        },
+        {
+          "day_master": "癸",
+          "target_stem": "戊",
+          "ten_god": "正官"
+        },
+        {
+          "day_master": "癸",
+          "target_stem": "己",
+          "ten_god": "七杀"
+        },
+        {
+          "day_master": "癸",
+          "target_stem": "庚",
+          "ten_god": "正印"
+        },
+        {
+          "day_master": "癸",
+          "target_stem": "辛",
+          "ten_god": "偏印"
+        },
+        {
+          "day_master": "癸",
+          "target_stem": "壬",
+          "ten_god": "劫财"
+        },
+        {
+          "day_master": "癸",
+          "target_stem": "癸",
+          "ten_god": "比肩"
+        }
+      ]
+    },
+    {
+      "table_id": "ref.twelve-growth-stages.matrix",
+      "title": "十天干—十二地支长生状态矩阵",
+      "concept_ids": [
+        "bazi.system.twelve-stages",
+        "bazi.stage.changsheng",
+        "bazi.stage.muyu",
+        "bazi.stage.guandai",
+        "bazi.stage.linguan",
+        "bazi.stage.diwang",
+        "bazi.stage.shuai",
+        "bazi.stage.bing",
+        "bazi.stage.si",
+        "bazi.stage.mu",
+        "bazi.stage.jue",
+        "bazi.stage.tai",
+        "bazi.stage.yang"
+      ],
+      "data_kind": "engine_compatible_lookup",
+      "source_refs": [
+        {
+          "source_id": "src.lunar-javascript.lunar.v1.7.7",
+          "anchor": {
+            "kind": "line",
+            "line_start": 3888,
+            "line_end": 3901
+          },
+          "note": "lunar-javascript v1.7.7 十二长生状态与天干偏移"
+        },
+        {
+          "source_id": "src.lunar-javascript.lunar.v1.7.7",
+          "anchor": {
+            "kind": "line",
+            "line_start": 5663,
+            "line_end": 5672
+          },
+          "note": "lunar-javascript v1.7.7 十二长生顺逆计算"
+        }
+      ],
+      "caveat": "本表用于与当前 lunar-javascript 排盘实现保持一致；阴阳顺逆存在古籍异议，解释层不得把实现选择说成唯一流派真理。",
+      "entries": [
+        {
+          "stem": "甲",
+          "branch": "子",
+          "stage": "沐浴"
+        },
+        {
+          "stem": "甲",
+          "branch": "丑",
+          "stage": "冠带"
+        },
+        {
+          "stem": "甲",
+          "branch": "寅",
+          "stage": "临官"
+        },
+        {
+          "stem": "甲",
+          "branch": "卯",
+          "stage": "帝旺"
+        },
+        {
+          "stem": "甲",
+          "branch": "辰",
+          "stage": "衰"
+        },
+        {
+          "stem": "甲",
+          "branch": "巳",
+          "stage": "病"
+        },
+        {
+          "stem": "甲",
+          "branch": "午",
+          "stage": "死"
+        },
+        {
+          "stem": "甲",
+          "branch": "未",
+          "stage": "墓"
+        },
+        {
+          "stem": "甲",
+          "branch": "申",
+          "stage": "绝"
+        },
+        {
+          "stem": "甲",
+          "branch": "酉",
+          "stage": "胎"
+        },
+        {
+          "stem": "甲",
+          "branch": "戌",
+          "stage": "养"
+        },
+        {
+          "stem": "甲",
+          "branch": "亥",
+          "stage": "长生"
+        },
+        {
+          "stem": "乙",
+          "branch": "子",
+          "stage": "病"
+        },
+        {
+          "stem": "乙",
+          "branch": "丑",
+          "stage": "衰"
+        },
+        {
+          "stem": "乙",
+          "branch": "寅",
+          "stage": "帝旺"
+        },
+        {
+          "stem": "乙",
+          "branch": "卯",
+          "stage": "临官"
+        },
+        {
+          "stem": "乙",
+          "branch": "辰",
+          "stage": "冠带"
+        },
+        {
+          "stem": "乙",
+          "branch": "巳",
+          "stage": "沐浴"
+        },
+        {
+          "stem": "乙",
+          "branch": "午",
+          "stage": "长生"
+        },
+        {
+          "stem": "乙",
+          "branch": "未",
+          "stage": "养"
+        },
+        {
+          "stem": "乙",
+          "branch": "申",
+          "stage": "胎"
+        },
+        {
+          "stem": "乙",
+          "branch": "酉",
+          "stage": "绝"
+        },
+        {
+          "stem": "乙",
+          "branch": "戌",
+          "stage": "墓"
+        },
+        {
+          "stem": "乙",
+          "branch": "亥",
+          "stage": "死"
+        },
+        {
+          "stem": "丙",
+          "branch": "子",
+          "stage": "胎"
+        },
+        {
+          "stem": "丙",
+          "branch": "丑",
+          "stage": "养"
+        },
+        {
+          "stem": "丙",
+          "branch": "寅",
+          "stage": "长生"
+        },
+        {
+          "stem": "丙",
+          "branch": "卯",
+          "stage": "沐浴"
+        },
+        {
+          "stem": "丙",
+          "branch": "辰",
+          "stage": "冠带"
+        },
+        {
+          "stem": "丙",
+          "branch": "巳",
+          "stage": "临官"
+        },
+        {
+          "stem": "丙",
+          "branch": "午",
+          "stage": "帝旺"
+        },
+        {
+          "stem": "丙",
+          "branch": "未",
+          "stage": "衰"
+        },
+        {
+          "stem": "丙",
+          "branch": "申",
+          "stage": "病"
+        },
+        {
+          "stem": "丙",
+          "branch": "酉",
+          "stage": "死"
+        },
+        {
+          "stem": "丙",
+          "branch": "戌",
+          "stage": "墓"
+        },
+        {
+          "stem": "丙",
+          "branch": "亥",
+          "stage": "绝"
+        },
+        {
+          "stem": "丁",
+          "branch": "子",
+          "stage": "绝"
+        },
+        {
+          "stem": "丁",
+          "branch": "丑",
+          "stage": "墓"
+        },
+        {
+          "stem": "丁",
+          "branch": "寅",
+          "stage": "死"
+        },
+        {
+          "stem": "丁",
+          "branch": "卯",
+          "stage": "病"
+        },
+        {
+          "stem": "丁",
+          "branch": "辰",
+          "stage": "衰"
+        },
+        {
+          "stem": "丁",
+          "branch": "巳",
+          "stage": "帝旺"
+        },
+        {
+          "stem": "丁",
+          "branch": "午",
+          "stage": "临官"
+        },
+        {
+          "stem": "丁",
+          "branch": "未",
+          "stage": "冠带"
+        },
+        {
+          "stem": "丁",
+          "branch": "申",
+          "stage": "沐浴"
+        },
+        {
+          "stem": "丁",
+          "branch": "酉",
+          "stage": "长生"
+        },
+        {
+          "stem": "丁",
+          "branch": "戌",
+          "stage": "养"
+        },
+        {
+          "stem": "丁",
+          "branch": "亥",
+          "stage": "胎"
+        },
+        {
+          "stem": "戊",
+          "branch": "子",
+          "stage": "胎"
+        },
+        {
+          "stem": "戊",
+          "branch": "丑",
+          "stage": "养"
+        },
+        {
+          "stem": "戊",
+          "branch": "寅",
+          "stage": "长生"
+        },
+        {
+          "stem": "戊",
+          "branch": "卯",
+          "stage": "沐浴"
+        },
+        {
+          "stem": "戊",
+          "branch": "辰",
+          "stage": "冠带"
+        },
+        {
+          "stem": "戊",
+          "branch": "巳",
+          "stage": "临官"
+        },
+        {
+          "stem": "戊",
+          "branch": "午",
+          "stage": "帝旺"
+        },
+        {
+          "stem": "戊",
+          "branch": "未",
+          "stage": "衰"
+        },
+        {
+          "stem": "戊",
+          "branch": "申",
+          "stage": "病"
+        },
+        {
+          "stem": "戊",
+          "branch": "酉",
+          "stage": "死"
+        },
+        {
+          "stem": "戊",
+          "branch": "戌",
+          "stage": "墓"
+        },
+        {
+          "stem": "戊",
+          "branch": "亥",
+          "stage": "绝"
+        },
+        {
+          "stem": "己",
+          "branch": "子",
+          "stage": "绝"
+        },
+        {
+          "stem": "己",
+          "branch": "丑",
+          "stage": "墓"
+        },
+        {
+          "stem": "己",
+          "branch": "寅",
+          "stage": "死"
+        },
+        {
+          "stem": "己",
+          "branch": "卯",
+          "stage": "病"
+        },
+        {
+          "stem": "己",
+          "branch": "辰",
+          "stage": "衰"
+        },
+        {
+          "stem": "己",
+          "branch": "巳",
+          "stage": "帝旺"
+        },
+        {
+          "stem": "己",
+          "branch": "午",
+          "stage": "临官"
+        },
+        {
+          "stem": "己",
+          "branch": "未",
+          "stage": "冠带"
+        },
+        {
+          "stem": "己",
+          "branch": "申",
+          "stage": "沐浴"
+        },
+        {
+          "stem": "己",
+          "branch": "酉",
+          "stage": "长生"
+        },
+        {
+          "stem": "己",
+          "branch": "戌",
+          "stage": "养"
+        },
+        {
+          "stem": "己",
+          "branch": "亥",
+          "stage": "胎"
+        },
+        {
+          "stem": "庚",
+          "branch": "子",
+          "stage": "死"
+        },
+        {
+          "stem": "庚",
+          "branch": "丑",
+          "stage": "墓"
+        },
+        {
+          "stem": "庚",
+          "branch": "寅",
+          "stage": "绝"
+        },
+        {
+          "stem": "庚",
+          "branch": "卯",
+          "stage": "胎"
+        },
+        {
+          "stem": "庚",
+          "branch": "辰",
+          "stage": "养"
+        },
+        {
+          "stem": "庚",
+          "branch": "巳",
+          "stage": "长生"
+        },
+        {
+          "stem": "庚",
+          "branch": "午",
+          "stage": "沐浴"
+        },
+        {
+          "stem": "庚",
+          "branch": "未",
+          "stage": "冠带"
+        },
+        {
+          "stem": "庚",
+          "branch": "申",
+          "stage": "临官"
+        },
+        {
+          "stem": "庚",
+          "branch": "酉",
+          "stage": "帝旺"
+        },
+        {
+          "stem": "庚",
+          "branch": "戌",
+          "stage": "衰"
+        },
+        {
+          "stem": "庚",
+          "branch": "亥",
+          "stage": "病"
+        },
+        {
+          "stem": "辛",
+          "branch": "子",
+          "stage": "长生"
+        },
+        {
+          "stem": "辛",
+          "branch": "丑",
+          "stage": "养"
+        },
+        {
+          "stem": "辛",
+          "branch": "寅",
+          "stage": "胎"
+        },
+        {
+          "stem": "辛",
+          "branch": "卯",
+          "stage": "绝"
+        },
+        {
+          "stem": "辛",
+          "branch": "辰",
+          "stage": "墓"
+        },
+        {
+          "stem": "辛",
+          "branch": "巳",
+          "stage": "死"
+        },
+        {
+          "stem": "辛",
+          "branch": "午",
+          "stage": "病"
+        },
+        {
+          "stem": "辛",
+          "branch": "未",
+          "stage": "衰"
+        },
+        {
+          "stem": "辛",
+          "branch": "申",
+          "stage": "帝旺"
+        },
+        {
+          "stem": "辛",
+          "branch": "酉",
+          "stage": "临官"
+        },
+        {
+          "stem": "辛",
+          "branch": "戌",
+          "stage": "冠带"
+        },
+        {
+          "stem": "辛",
+          "branch": "亥",
+          "stage": "沐浴"
+        },
+        {
+          "stem": "壬",
+          "branch": "子",
+          "stage": "帝旺"
+        },
+        {
+          "stem": "壬",
+          "branch": "丑",
+          "stage": "衰"
+        },
+        {
+          "stem": "壬",
+          "branch": "寅",
+          "stage": "病"
+        },
+        {
+          "stem": "壬",
+          "branch": "卯",
+          "stage": "死"
+        },
+        {
+          "stem": "壬",
+          "branch": "辰",
+          "stage": "墓"
+        },
+        {
+          "stem": "壬",
+          "branch": "巳",
+          "stage": "绝"
+        },
+        {
+          "stem": "壬",
+          "branch": "午",
+          "stage": "胎"
+        },
+        {
+          "stem": "壬",
+          "branch": "未",
+          "stage": "养"
+        },
+        {
+          "stem": "壬",
+          "branch": "申",
+          "stage": "长生"
+        },
+        {
+          "stem": "壬",
+          "branch": "酉",
+          "stage": "沐浴"
+        },
+        {
+          "stem": "壬",
+          "branch": "戌",
+          "stage": "冠带"
+        },
+        {
+          "stem": "壬",
+          "branch": "亥",
+          "stage": "临官"
+        },
+        {
+          "stem": "癸",
+          "branch": "子",
+          "stage": "临官"
+        },
+        {
+          "stem": "癸",
+          "branch": "丑",
+          "stage": "冠带"
+        },
+        {
+          "stem": "癸",
+          "branch": "寅",
+          "stage": "沐浴"
+        },
+        {
+          "stem": "癸",
+          "branch": "卯",
+          "stage": "长生"
+        },
+        {
+          "stem": "癸",
+          "branch": "辰",
+          "stage": "养"
+        },
+        {
+          "stem": "癸",
+          "branch": "巳",
+          "stage": "胎"
+        },
+        {
+          "stem": "癸",
+          "branch": "午",
+          "stage": "绝"
+        },
+        {
+          "stem": "癸",
+          "branch": "未",
+          "stage": "墓"
+        },
+        {
+          "stem": "癸",
+          "branch": "申",
+          "stage": "死"
+        },
+        {
+          "stem": "癸",
+          "branch": "酉",
+          "stage": "病"
+        },
+        {
+          "stem": "癸",
+          "branch": "戌",
+          "stage": "衰"
+        },
+        {
+          "stem": "癸",
+          "branch": "亥",
+          "stage": "帝旺"
+        }
+      ]
+    },
+    {
+      "table_id": "ref.nayin.sixty-jiazi",
+      "title": "六十甲子纳音表",
+      "concept_ids": [
+        "bazi.system.nayin"
+      ],
+      "data_kind": "deterministic_lookup",
+      "source_refs": [
+        {
+          "source_id": "src.lunar-javascript.lunar.v1.7.7",
+          "anchor": {
+            "kind": "line",
+            "line_start": 4582,
+            "line_end": 4642
+          },
+          "note": "lunar-javascript v1.7.7 六十甲子纳音表"
+        }
+      ],
+      "entries": [
+        {
+          "jiazi": "甲子",
+          "nayin": "海中金"
+        },
+        {
+          "jiazi": "乙丑",
+          "nayin": "海中金"
+        },
+        {
+          "jiazi": "丙寅",
+          "nayin": "炉中火"
+        },
+        {
+          "jiazi": "丁卯",
+          "nayin": "炉中火"
+        },
+        {
+          "jiazi": "戊辰",
+          "nayin": "大林木"
+        },
+        {
+          "jiazi": "己巳",
+          "nayin": "大林木"
+        },
+        {
+          "jiazi": "庚午",
+          "nayin": "路旁土"
+        },
+        {
+          "jiazi": "辛未",
+          "nayin": "路旁土"
+        },
+        {
+          "jiazi": "壬申",
+          "nayin": "剑锋金"
+        },
+        {
+          "jiazi": "癸酉",
+          "nayin": "剑锋金"
+        },
+        {
+          "jiazi": "甲戌",
+          "nayin": "山头火"
+        },
+        {
+          "jiazi": "乙亥",
+          "nayin": "山头火"
+        },
+        {
+          "jiazi": "丙子",
+          "nayin": "涧下水"
+        },
+        {
+          "jiazi": "丁丑",
+          "nayin": "涧下水"
+        },
+        {
+          "jiazi": "戊寅",
+          "nayin": "城头土"
+        },
+        {
+          "jiazi": "己卯",
+          "nayin": "城头土"
+        },
+        {
+          "jiazi": "庚辰",
+          "nayin": "白蜡金"
+        },
+        {
+          "jiazi": "辛巳",
+          "nayin": "白蜡金"
+        },
+        {
+          "jiazi": "壬午",
+          "nayin": "杨柳木"
+        },
+        {
+          "jiazi": "癸未",
+          "nayin": "杨柳木"
+        },
+        {
+          "jiazi": "甲申",
+          "nayin": "泉中水"
+        },
+        {
+          "jiazi": "乙酉",
+          "nayin": "泉中水"
+        },
+        {
+          "jiazi": "丙戌",
+          "nayin": "屋上土"
+        },
+        {
+          "jiazi": "丁亥",
+          "nayin": "屋上土"
+        },
+        {
+          "jiazi": "戊子",
+          "nayin": "霹雳火"
+        },
+        {
+          "jiazi": "己丑",
+          "nayin": "霹雳火"
+        },
+        {
+          "jiazi": "庚寅",
+          "nayin": "松柏木"
+        },
+        {
+          "jiazi": "辛卯",
+          "nayin": "松柏木"
+        },
+        {
+          "jiazi": "壬辰",
+          "nayin": "长流水"
+        },
+        {
+          "jiazi": "癸巳",
+          "nayin": "长流水"
+        },
+        {
+          "jiazi": "甲午",
+          "nayin": "沙中金"
+        },
+        {
+          "jiazi": "乙未",
+          "nayin": "沙中金"
+        },
+        {
+          "jiazi": "丙申",
+          "nayin": "山下火"
+        },
+        {
+          "jiazi": "丁酉",
+          "nayin": "山下火"
+        },
+        {
+          "jiazi": "戊戌",
+          "nayin": "平地木"
+        },
+        {
+          "jiazi": "己亥",
+          "nayin": "平地木"
+        },
+        {
+          "jiazi": "庚子",
+          "nayin": "壁上土"
+        },
+        {
+          "jiazi": "辛丑",
+          "nayin": "壁上土"
+        },
+        {
+          "jiazi": "壬寅",
+          "nayin": "金箔金"
+        },
+        {
+          "jiazi": "癸卯",
+          "nayin": "金箔金"
+        },
+        {
+          "jiazi": "甲辰",
+          "nayin": "覆灯火"
+        },
+        {
+          "jiazi": "乙巳",
+          "nayin": "覆灯火"
+        },
+        {
+          "jiazi": "丙午",
+          "nayin": "天河水"
+        },
+        {
+          "jiazi": "丁未",
+          "nayin": "天河水"
+        },
+        {
+          "jiazi": "戊申",
+          "nayin": "大驿土"
+        },
+        {
+          "jiazi": "己酉",
+          "nayin": "大驿土"
+        },
+        {
+          "jiazi": "庚戌",
+          "nayin": "钗钏金"
+        },
+        {
+          "jiazi": "辛亥",
+          "nayin": "钗钏金"
+        },
+        {
+          "jiazi": "壬子",
+          "nayin": "桑柘木"
+        },
+        {
+          "jiazi": "癸丑",
+          "nayin": "桑柘木"
+        },
+        {
+          "jiazi": "甲寅",
+          "nayin": "大溪水"
+        },
+        {
+          "jiazi": "乙卯",
+          "nayin": "大溪水"
+        },
+        {
+          "jiazi": "丙辰",
+          "nayin": "沙中土"
+        },
+        {
+          "jiazi": "丁巳",
+          "nayin": "沙中土"
+        },
+        {
+          "jiazi": "戊午",
+          "nayin": "天上火"
+        },
+        {
+          "jiazi": "己未",
+          "nayin": "天上火"
+        },
+        {
+          "jiazi": "庚申",
+          "nayin": "石榴木"
+        },
+        {
+          "jiazi": "辛酉",
+          "nayin": "石榴木"
+        },
+        {
+          "jiazi": "壬戌",
+          "nayin": "大海水"
+        },
+        {
+          "jiazi": "癸亥",
+          "nayin": "大海水"
+        }
+      ]
+    },
+    {
+      "table_id": "ref.stem-combinations",
+      "title": "天干五合配对",
+      "concept_ids": [
+        "bazi.relationship.combine",
+        "bazi.relationship.stem-combine"
+      ],
+      "data_kind": "presence_lookup",
+      "source_refs": [
+        {
+          "source_id": "src.classic.sanming-tonghui.vol2.wikimedia.20260730",
+          "anchor": {
+            "kind": "line",
+            "line_start": 656,
+            "line_end": 706
+          },
+          "note": "《三命通会》卷二“论十干合”；配对与化气解释需分层"
+        }
+      ],
+      "caveat": "这里只检测配对；是否化、化到何种程度必须另设带条件的流派规则。",
+      "entries": [
+        {
+          "stems": [
+            "甲",
+            "己"
+          ],
+          "conventional_result": "earth"
+        },
+        {
+          "stems": [
+            "乙",
+            "庚"
+          ],
+          "conventional_result": "metal"
+        },
+        {
+          "stems": [
+            "丙",
+            "辛"
+          ],
+          "conventional_result": "water"
+        },
+        {
+          "stems": [
+            "丁",
+            "壬"
+          ],
+          "conventional_result": "wood"
+        },
+        {
+          "stems": [
+            "戊",
+            "癸"
+          ],
+          "conventional_result": "fire"
+        }
+      ]
+    },
+    {
+      "table_id": "ref.branch-interactions",
+      "title": "地支合冲刑害破基础关系",
+      "concept_ids": [
+        "bazi.relationship.combine",
+        "bazi.relationship.branch-six-combine",
+        "bazi.relationship.trine",
+        "bazi.relationship.directional",
+        "bazi.relationship.clash",
+        "bazi.relationship.punishment",
+        "bazi.relationship.harm",
+        "bazi.relationship.break"
+      ],
+      "data_kind": "presence_lookup",
+      "source_refs": [
+        {
+          "source_id": "src.openfate.bazi-engine.interactions.v1.1.2",
+          "anchor": {
+            "kind": "line",
+            "line_start": 8,
+            "line_end": 65
+          },
+          "note": "OpenFate v1.1.2 六冲、六合、三合、三会、刑、破、害检测表"
+        }
+      ],
+      "caveat": "只判定关系是否出现，不提供能量分数、吉凶或应期；三刑、六害、六破的适用性另保留古籍冲突。",
+      "entries": {
+        "clashes": [
+          [
+            "子",
+            "午"
+          ],
+          [
+            "丑",
+            "未"
+          ],
+          [
+            "寅",
+            "申"
+          ],
+          [
+            "卯",
+            "酉"
+          ],
+          [
+            "辰",
+            "戌"
+          ],
+          [
+            "巳",
+            "亥"
+          ]
+        ],
+        "six_combinations": [
+          {
+            "branches": [
+              "子",
+              "丑"
+            ],
+            "conventional_result": "earth"
+          },
+          {
+            "branches": [
+              "寅",
+              "亥"
+            ],
+            "conventional_result": "wood"
+          },
+          {
+            "branches": [
+              "卯",
+              "戌"
+            ],
+            "conventional_result": "fire"
+          },
+          {
+            "branches": [
+              "辰",
+              "酉"
+            ],
+            "conventional_result": "metal"
+          },
+          {
+            "branches": [
+              "巳",
+              "申"
+            ],
+            "conventional_result": "water"
+          },
+          {
+            "branches": [
+              "午",
+              "未"
+            ],
+            "conventional_result": "fire"
+          }
+        ],
+        "trines": [
+          {
+            "branches": [
+              "申",
+              "子",
+              "辰"
+            ],
+            "result": "water"
+          },
+          {
+            "branches": [
+              "亥",
+              "卯",
+              "未"
+            ],
+            "result": "wood"
+          },
+          {
+            "branches": [
+              "寅",
+              "午",
+              "戌"
+            ],
+            "result": "fire"
+          },
+          {
+            "branches": [
+              "巳",
+              "酉",
+              "丑"
+            ],
+            "result": "metal"
+          }
+        ],
+        "directional_combinations": [
+          {
+            "branches": [
+              "寅",
+              "卯",
+              "辰"
+            ],
+            "result": "wood"
+          },
+          {
+            "branches": [
+              "巳",
+              "午",
+              "未"
+            ],
+            "result": "fire"
+          },
+          {
+            "branches": [
+              "申",
+              "酉",
+              "戌"
+            ],
+            "result": "metal"
+          },
+          {
+            "branches": [
+              "亥",
+              "子",
+              "丑"
+            ],
+            "result": "water"
+          }
+        ],
+        "punishments": [
+          {
+            "branches": [
+              "寅",
+              "巳",
+              "申"
+            ],
+            "label": "无恩之刑"
+          },
+          {
+            "branches": [
+              "丑",
+              "戌",
+              "未"
+            ],
+            "label": "持势之刑"
+          },
+          {
+            "branches": [
+              "子",
+              "卯"
+            ],
+            "label": "无礼之刑"
+          },
+          {
+            "branches": [
+              "辰",
+              "辰"
+            ],
+            "label": "自刑"
+          },
+          {
+            "branches": [
+              "午",
+              "午"
+            ],
+            "label": "自刑"
+          },
+          {
+            "branches": [
+              "酉",
+              "酉"
+            ],
+            "label": "自刑"
+          },
+          {
+            "branches": [
+              "亥",
+              "亥"
+            ],
+            "label": "自刑"
+          }
+        ],
+        "harms": [
+          [
+            "子",
+            "未"
+          ],
+          [
+            "丑",
+            "午"
+          ],
+          [
+            "寅",
+            "巳"
+          ],
+          [
+            "卯",
+            "辰"
+          ],
+          [
+            "申",
+            "亥"
+          ],
+          [
+            "酉",
+            "戌"
+          ]
+        ],
+        "destructions": [
+          [
+            "子",
+            "酉"
+          ],
+          [
+            "丑",
+            "辰"
+          ],
+          [
+            "寅",
+            "亥"
+          ],
+          [
+            "卯",
+            "午"
+          ],
+          [
+            "巳",
+            "申"
+          ],
+          [
+            "未",
+            "戌"
+          ]
+        ]
+      }
+    },
+    {
+      "table_id": "ref.shensha.core-lookups",
+      "title": "首批神煞查表",
+      "concept_ids": [
+        "bazi.system.shensha",
+        "bazi.shensha.tianyi",
+        "bazi.shensha.travel-horse",
+        "bazi.shensha.peach",
+        "bazi.shensha.xianchi",
+        "bazi.shensha.huagai",
+        "bazi.shensha.taiji",
+        "bazi.shensha.jiesha",
+        "bazi.shensha.zaisha"
+      ],
+      "data_kind": "traditional_lookup",
+      "source_refs": [
+        {
+          "source_id": "src.classic.sanming-tonghui.vol2.wikimedia.20260730",
+          "anchor": {
+            "kind": "line",
+            "line_start": 897,
+            "line_end": 929
+          },
+          "note": "《三命通会》卷二“论将星华盖”“论咸池”"
+        },
+        {
+          "source_id": "src.classic.sanming-tonghui.vol3.wikimedia.20260730",
+          "anchor": {
+            "kind": "line",
+            "line_start": 139,
+            "line_end": 285
+          },
+          "note": "《三命通会》卷三“论驿马”"
+        },
+        {
+          "source_id": "src.classic.sanming-tonghui.vol3.wikimedia.20260730",
+          "anchor": {
+            "kind": "line",
+            "line_start": 307,
+            "line_end": 403
+          },
+          "note": "《三命通会》卷三“论天乙贵人”"
+        },
+        {
+          "source_id": "src.classic.sanming-tonghui.vol3.wikimedia.20260730",
+          "anchor": {
+            "kind": "line",
+            "line_start": 512,
+            "line_end": 534
+          },
+          "note": "《三命通会》卷三“论太极贵”"
+        },
+        {
+          "source_id": "src.classic.sanming-tonghui.vol3.wikimedia.20260730",
+          "anchor": {
+            "kind": "line",
+            "line_start": 629,
+            "line_end": 652
+          },
+          "note": "《三命通会》卷三“论劫煞亡神”"
+        },
+        {
+          "source_id": "src.classic.sanming-tonghui.vol3.wikimedia.20260730",
+          "anchor": {
+            "kind": "line",
+            "line_start": 823,
+            "line_end": 832
+          },
+          "note": "《三命通会》卷三“论灾煞”"
+        }
+      ],
+      "caveat": "只返回命中与查法出处；吉凶、强弱、应事与优先级属于流派解释。不同资料对以年支或日支起查存在口径差异。",
+      "entries": {
+        "tianyi_by_stem": {
+          "甲戊庚": [
+            "丑",
+            "未"
+          ],
+          "乙己": [
+            "子",
+            "申"
+          ],
+          "丙丁": [
+            "亥",
+            "酉"
+          ],
+          "壬癸": [
+            "巳",
+            "卯"
+          ],
+          "辛": [
+            "寅",
+            "午"
+          ]
+        },
+        "yima_by_branch_group": {
+          "寅午戌": "申",
+          "亥卯未": "巳",
+          "申子辰": "寅",
+          "巳酉丑": "亥"
+        },
+        "xianchi_by_branch_group": {
+          "寅午戌": "卯",
+          "巳酉丑": "午",
+          "申子辰": "酉",
+          "亥卯未": "子"
+        },
+        "huagai_by_branch_group": {
+          "寅午戌": "戌",
+          "巳酉丑": "丑",
+          "申子辰": "辰",
+          "亥卯未": "未"
+        },
+        "taiji_by_stem": {
+          "甲乙": [
+            "子",
+            "午"
+          ],
+          "丙丁": [
+            "卯",
+            "酉"
+          ],
+          "戊己": [
+            "辰",
+            "戌",
+            "丑",
+            "未"
+          ],
+          "庚辛": [
+            "寅",
+            "亥"
+          ],
+          "壬癸": [
+            "巳",
+            "申"
+          ]
+        },
+        "jiesha_by_branch_group": {
+          "申子辰": "巳",
+          "寅午戌": "亥",
+          "巳酉丑": "寅",
+          "亥卯未": "申"
+        },
+        "zaisha_by_branch_group": {
+          "申子辰": "午",
+          "寅午戌": "子",
+          "巳酉丑": "卯",
+          "亥卯未": "酉"
+        }
+      }
+    },
+    {
+      "table_id": "framework.strength",
+      "title": "旺衰分析最小输入框架",
+      "concept_ids": [
+        "bazi.state.strength",
+        "bazi.state.strong",
+        "bazi.state.weak",
+        "bazi.technique.de-ling",
+        "bazi.technique.de-di",
+        "bazi.technique.de-shi",
+        "bazi.technique.rooting",
+        "bazi.technique.revealing"
+      ],
+      "data_kind": "source_scoped_framework",
+      "source_refs": [
+        {
+          "source_id": "src.classic.ditian-sui-chanwei.wikimedia.20260730",
+          "anchor": {
+            "kind": "line",
+            "line_start": 2396,
+            "line_end": 2402
+          },
+          "note": "《滴天髓阐微》“月令”说明月令的重要性及天地响应"
+        },
+        {
+          "source_id": "src.classic.ditian-sui-chanwei.wikimedia.20260730",
+          "anchor": {
+            "kind": "line",
+            "line_start": 2458,
+            "line_end": 2458
+          },
+          "note": "《滴天髓阐微》指出旺衰不可只按月令死判，须合看四柱与通根"
+        }
+      ],
+      "entries": [
+        "月令与司令",
+        "年日时对日主的损益",
+        "地支通根的层级",
+        "透干与生克制化",
+        "全局气势与是否偏枯"
+      ],
+      "caveat": "不能把得令直接等同于身强，也不能只凭元素数量计分。"
+    },
+    {
+      "table_id": "framework.patterns",
+      "title": "格局分析最小输入框架",
+      "concept_ids": [
+        "bazi.system.pattern",
+        "bazi.pattern.established",
+        "bazi.pattern.broken",
+        "bazi.pattern.kill-resource",
+        "bazi.pattern.output-wealth",
+        "bazi.pattern.wealth-officer"
+      ],
+      "data_kind": "source_scoped_framework",
+      "source_refs": [
+        {
+          "source_id": "src.classic.ditian-sui-chanwei.wikimedia.20260730",
+          "anchor": {
+            "kind": "line",
+            "line_start": 2094,
+            "line_end": 2094
+          },
+          "note": "《滴天髓阐微》格局取法：月令、透干、司令、真假与清浊"
+        },
+        {
+          "source_id": "src.classic.sanming-tonghui.siku.vol5.wikimedia.20260730",
+          "anchor": {
+            "kind": "line",
+            "line_start": 78,
+            "line_end": 78
+          },
+          "note": "《三命通会》卷五偏官条：杀、印、身强弱与制化须轻重得所"
+        }
+      ],
+      "entries": [
+        "月令所藏与司令",
+        "月令之神是否透干",
+        "格局真假与清浊",
+        "日主承载能力",
+        "制、化、生、助是否适量",
+        "成格、破格与救应条件"
+      ],
+      "caveat": "杀印相生、食神生财、财官相生均不得只按名称命中。"
+    },
+    {
+      "table_id": "framework.climate-regulation",
+      "title": "调候分析最小输入框架",
+      "concept_ids": [
+        "bazi.technique.climate-regulation"
+      ],
+      "data_kind": "source_scoped_framework",
+      "source_refs": [
+        {
+          "source_id": "src.classic.ditian-sui-chanwei.wikimedia.20260730",
+          "anchor": {
+            "kind": "line",
+            "line_start": 960,
+            "line_end": 1006
+          },
+          "note": "《滴天髓阐微》案例中以寒暖、阴阳配合观察调候"
+        }
+      ],
+      "entries": [
+        "出生节令与寒暖燥湿背景",
+        "原局是否已有调节五行",
+        "调节五行是否有根、可用且未受重伤",
+        "大运流年是否改变原局寒暖燥湿"
+      ],
+      "caveat": "本轮只建立证据化分析框架，不发布逐日主逐月的唯一调候用神表；健康解释不得替代医学判断。"
+    },
+    {
+      "table_id": "framework.storage-and-opening",
+      "title": "墓库与开库冲突框架",
+      "concept_ids": [
+        "bazi.technique.storage",
+        "bazi.technique.open-storage"
+      ],
+      "data_kind": "source_scoped_framework",
+      "source_refs": [
+        {
+          "source_id": "src.classic.ditian-sui-chanwei.wikimedia.20260730",
+          "anchor": {
+            "kind": "line",
+            "line_start": 496,
+            "line_end": 496
+          },
+          "note": "《滴天髓阐微》反对把墓库一概视为逢冲即发，要求视强弱喜忌"
+        },
+        {
+          "source_id": "src.classic.sanming-tonghui.siku.vol5.wikimedia.20260730",
+          "anchor": {
+            "kind": "line",
+            "line_start": 153,
+            "line_end": 159
+          },
+          "note": "《三命通会》卷五杂气财官条保留另一套冲刑开库口径"
+        }
+      ],
+      "entries": [
+        "先区分五行之墓、通根之库与财库解释",
+        "确认库中所藏是否为所用",
+        "确认冲前后本根是增强、引出还是受伤",
+        "同时检查透干、司令、强弱、合绊与岁运"
+      ],
+      "caveat": "《三命通会》保留冲刑开库口径，《滴天髓阐微》明确反对一概逢冲即发；系统必须并列呈现冲突。"
+    },
+    {
+      "table_id": "framework.timing",
+      "title": "大运流年应期分层",
+      "concept_ids": [
+        "bazi.time.luck-pillar",
+        "bazi.time.annual",
+        "bazi.time.start",
+        "bazi.time.timing"
+      ],
+      "data_kind": "source_scoped_framework",
+      "source_refs": [
+        {
+          "source_id": "src.classic.sanming-tonghui.vol2.wikimedia.20260730",
+          "anchor": {
+            "kind": "line",
+            "line_start": 531,
+            "line_end": 655
+          },
+          "note": "《三命通会》卷二“大运、小运、太岁、岁运”"
+        },
+        {
+          "source_id": "src.openfate.bazi-engine.readme.v1.1.2",
+          "anchor": {
+            "kind": "line",
+            "line_start": 151,
+            "line_end": 181
+          },
+          "note": "OpenFate v1.1.2 起运与大运输出说明"
+        }
+      ],
+      "entries": [
+        "确定性排盘：起运方向、起运时间、大运干支与年份",
+        "关系触发：运柱、流年与原局的合冲刑害破、生克制化",
+        "流派解释：哪些触发具备优先级与适用条件",
+        "案例结论：具体年份只作为带不确定性的个案推理"
+      ],
+      "caveat": "排盘日期可确定计算，具体事件与年份结论不能当作公共事实。"
+    }
+  ]
+}

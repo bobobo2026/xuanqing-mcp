@@ -555,7 +555,7 @@ export function renderChartPoster({
       ${
         noBranding
           ? ""
-          : `<span>Powered by <a href="https://github.com/bobobo2026/xuanqing-mcp">xuanqing-mcp</a> · 在线体验 <a href="https://spacebit.qzz.io/dao/guide">道可道</a></span>`
+          : `<span>Powered by <a href="https://github.com/bobobo2026/xuanqing-mcp">xuanqing-mcp</a> · 在线体验 <a href="https://daokedaoai.com/">道可道</a></span>`
       }
     </footer>
   </main>

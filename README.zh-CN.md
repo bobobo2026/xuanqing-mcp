@@ -11,7 +11,7 @@
 [![古籍数据许可: CC BY-SA 4.0](https://img.shields.io/badge/Classical%20Excerpts-CC%20BY--SA%204.0-B08946.svg)](LICENSE-DATA.md)
 [![Node >= 22](https://img.shields.io/badge/Node-%3E%3D22-1B1917.svg)](package.json)
 
-[**在线免安装 Playground ↗**](https://bobobo2026.github.io/xuanqing-mcp/) · [**完整版 Web 体验（道可道）↗**](https://spacebit.qzz.io/dao/guide) · [**古籍语料与幻觉评测集 ↗**](https://github.com/bobobo2026/xuanqing-tianji-knowledge) · [**通用书籍蒸馏框架 ↗**](https://github.com/bobobo2026/evidence-distill)
+[**在线免安装 Playground ↗**](https://bobobo2026.github.io/xuanqing-mcp/) · [**完整版 Web 体验（道可道）↗**](https://daokedaoai.com/) · [**古籍语料与幻觉评测集 ↗**](https://github.com/bobobo2026/xuanqing-tianji-knowledge) · [**通用书籍蒸馏框架 ↗**](https://github.com/bobobo2026/evidence-distill)
 
 </div>
 
@@ -90,7 +90,7 @@ npx -y github:bobobo2026/xuanqing-mcp poster --date 1995-08-22 --time 09:15 --ge
 | **[`xuanqing-mcp`](https://github.com/bobobo2026/xuanqing-mcp)**（本仓） | 八字+紫微双引擎 MCP、Agent Skill、断语核验与水墨关系场海报 | Claude Code / Cursor / OpenClaw 用户与 AI 开发者 |
 | **[`xuanqing-tianji-knowledge`](https://github.com/bobobo2026/xuanqing-tianji-knowledge)** | 双体系 CC BY-SA 4.0 证据语料库 + **`Fate-Hallucination-Bench` 60 题大模型幻觉评测集** | 传统文化研究者、RAG 工程师、大模型评测人员 |
 | **[`evidence-distill`](https://github.com/bobobo2026/evidence-distill)** | 通用可审计书籍与长语料蒸馏框架（防注入、多流派隔离、释放门禁、概念增量重建） | 法律/医疗/研报/古籍等高可靠性知识工程团队 |
-| **[道可道在线 Web](https://spacebit.qzz.io/dao/guide)** | 免配置移动端/桌面端完整体验：长期命盘档案管理、交互式概念图谱、专题深度问答 | 不想折腾命令行的普通用户与长期自研爱好者 |
+| **[道可道在线 Web](https://daokedaoai.com/)** | 免配置移动端/桌面端完整体验：159 页可溯源参考库、长期命盘档案管理、专题深度问答 | 不想折腾命令行的普通用户与长期自研爱好者 |
 
 ---
 

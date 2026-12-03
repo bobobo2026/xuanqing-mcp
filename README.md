@@ -13,7 +13,7 @@
 [![Data License: CC BY-SA 4.0](https://img.shields.io/badge/Classical%20Excerpts-CC%20BY--SA%204.0-B08946.svg)](LICENSE-DATA.md)
 [![Node >= 22](https://img.shields.io/badge/Node-%3E%3D22-1B1917.svg)](package.json)
 
-[**Live Interactive Playground ↗**](https://bobobo2026.github.io/xuanqing-mcp/) · [**Try Full Web App (DaoKeDao 道可道) ↗**](https://spacebit.qzz.io/dao/guide) · [**Auditable Corpus & Benchmark ↗**](https://github.com/bobobo2026/xuanqing-tianji-knowledge) · [**Book Distillation Framework ↗**](https://github.com/bobobo2026/evidence-distill)
+[**Live Interactive Playground ↗**](https://bobobo2026.github.io/xuanqing-mcp/) · [**Try Full Web App (DaoKeDao 道可道) ↗**](https://daokedaoai.com/) · [**Auditable Corpus & Benchmark ↗**](https://github.com/bobobo2026/xuanqing-tianji-knowledge) · [**Book Distillation Framework ↗**](https://github.com/bobobo2026/evidence-distill)
 
 </div>
 
@@ -119,7 +119,7 @@ Also exposes MCP Resources (`xuanqing://corpus/overview`, `xuanqing://reference-
 - **[`xuanqing-mcp`](https://github.com/bobobo2026/xuanqing-mcp)** *(this repo)* — Verifiable BaZi & Ziwei MCP Server, Agent Skill & Ink Poster Generator.
 - **[`xuanqing-tianji-knowledge`](https://github.com/bobobo2026/xuanqing-tianji-knowledge)** — Dual-System CC BY-SA 4.0 Auditable Classical Corpus + **`Fate-Hallucination-Bench` v1.0** (60-question anti-hallucination benchmark for LLMs).
 - **[`evidence-distill`](https://github.com/bobobo2026/evidence-distill)** — Domain-agnostic **Audit-Grade Book & Long-Corpus Distillation Framework** for AI Agents (Prompt-Injection Firewall, Multi-School Isolation, Zero-Weight Dedup, Release Gates & Incremental Concept Dossiers).
-- **[DaoKeDao (道可道) Web App](https://spacebit.qzz.io/dao/guide)** — Looking for a zero-setup mobile/web experience with persistent multi-chart archives, interactive concept atlas, and deep topic QA? Try DaoKeDao online.
+- **[DaoKeDao (道可道) Web App](https://daokedaoai.com/)** — Looking for a zero-setup mobile/web experience with 159 verifiable reference pages, persistent multi-chart archives, and deep topic QA? Try DaoKeDao online.
 
 ---
 

@@ -18,7 +18,7 @@ Never calculate Four Pillars, solar terms, True Solar Time, or 12-Palace stars b
    - Calendar (`solar` or `lunar`, leap month if lunar), date (`YYYY-MM-DD`), local clock time (`HH:MM`), gender (`male` / `female`), birth city or longitude.
    - Ask briefly if city/time is missing; explain why longitude matters for True Solar Time.
 2. **Cast Deterministically**:
-   - BaZi only → `cast_bazi_chart` (or CLI: `npx -y github:bobobo2026/xuanqing-mcp bazi --date ... --time ... --gender ... --city ...`).
+   - BaZi only → `cast_bazi_chart` (or CLI: `npx -y xuanqing-mcp bazi --date ... --time ... --gender ... --city ...`).
    - Ziwei only → `cast_ziwei_chart`.
    - Both / comprehensive → `cross_verify_charts`.
    - **Cross-Shichen Guard**: If `crossed_shichen_boundary: true`, explicitly alert the user before interpreting and confirm clock time & birthplace.

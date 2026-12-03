@@ -9,11 +9,12 @@
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
 [![CI](https://github.com/bobobo2026/xuanqing-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/bobobo2026/xuanqing-mcp/actions/workflows/ci.yml)
+[![npm version](https://img.shields.io/npm/v/xuanqing-mcp.svg?color=9E2F26)](https://www.npmjs.com/package/xuanqing-mcp)
 [![Code License: MIT](https://img.shields.io/badge/Code-MIT-2D6A4F.svg)](LICENSE)
 [![Data License: CC BY-SA 4.0](https://img.shields.io/badge/Classical%20Excerpts-CC%20BY--SA%204.0-B08946.svg)](LICENSE-DATA.md)
 [![Node >= 22](https://img.shields.io/badge/Node-%3E%3D22-1B1917.svg)](package.json)
 
-[**Live Interactive Playground ↗**](https://bobobo2026.github.io/xuanqing-mcp/) · [**Try Full Web App (DaoKeDao 道可道) ↗**](https://daokedaoai.com/) · [**Auditable Corpus & Benchmark ↗**](https://github.com/bobobo2026/xuanqing-tianji-knowledge) · [**Book Distillation Framework ↗**](https://github.com/bobobo2026/evidence-distill)
+[**Live Interactive Playground ↗**](https://bobobo2026.github.io/xuanqing-mcp/) · [**npm Package ↗**](https://www.npmjs.com/package/xuanqing-mcp) · [**Try Full Web App (DaoKeDao 道可道) ↗**](https://daokedaoai.com/) · [**Auditable Corpus & Benchmark ↗**](https://github.com/bobobo2026/xuanqing-tianji-knowledge) · [**Book Distillation Framework ↗**](https://github.com/bobobo2026/evidence-distill)
 
 </div>
 
@@ -52,7 +53,7 @@ Add to your MCP config (`claude_desktop_config.json`, `.cursor/mcp.json`, etc.):
   "mcpServers": {
     "xuanqing": {
       "command": "npx",
-      "args": ["-y", "github:bobobo2026/xuanqing-mcp"]
+      "args": ["-y", "xuanqing-mcp"]
     }
   }
 }
@@ -70,16 +71,16 @@ Or copy [`skills/xuanqing-fate/SKILL.md`](skills/xuanqing-fate/SKILL.md) into yo
 
 ```bash
 # Intercept a false branch-relation claim (Zi-Mao is Punishment, not Harm!)
-npx -y github:bobobo2026/xuanqing-mcp verify "子卯害"
+npx -y xuanqing-mcp verify "子卯害"
 
 # Inspect cross-classic disagreement (Sanming Tonghui vs Ditian Sui on Storage Clash)
-npx -y github:bobobo2026/xuanqing-mcp verify "墓库开库"
+npx -y xuanqing-mcp verify "墓库开库"
 
 # Cast BaZi with True Solar Time cross-shichen detection (Urumqi 87.62°E)
-npx -y github:bobobo2026/xuanqing-mcp bazi --date 1990-05-15 --time 14:30 --gender male --city 乌鲁木齐
+npx -y xuanqing-mcp bazi --date 1990-05-15 --time 14:30 --gender male --city 乌鲁木齐
 
 # Render a self-contained New-Chinese Ink-Gold Dual Chart Poster
-npx -y github:bobobo2026/xuanqing-mcp poster --date 1995-08-22 --time 09:15 --gender female --city 北京 --mode dual --out poster.html
+npx -y xuanqing-mcp poster --date 1995-08-22 --time 09:15 --gender female --city 北京 --mode dual --out poster.html
 ```
 
 ---

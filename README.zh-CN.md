@@ -7,11 +7,12 @@
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
 [![CI](https://github.com/bobobo2026/xuanqing-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/bobobo2026/xuanqing-mcp/actions/workflows/ci.yml)
+[![npm 版本](https://img.shields.io/npm/v/xuanqing-mcp.svg?color=9E2F26)](https://www.npmjs.com/package/xuanqing-mcp)
 [![代码许可: MIT](https://img.shields.io/badge/Code-MIT-2D6A4F.svg)](LICENSE)
 [![古籍数据许可: CC BY-SA 4.0](https://img.shields.io/badge/Classical%20Excerpts-CC%20BY--SA%204.0-B08946.svg)](LICENSE-DATA.md)
 [![Node >= 22](https://img.shields.io/badge/Node-%3E%3D22-1B1917.svg)](package.json)
 
-[**在线免安装 Playground ↗**](https://bobobo2026.github.io/xuanqing-mcp/) · [**完整版 Web 体验（道可道）↗**](https://daokedaoai.com/) · [**古籍语料与幻觉评测集 ↗**](https://github.com/bobobo2026/xuanqing-tianji-knowledge) · [**通用书籍蒸馏框架 ↗**](https://github.com/bobobo2026/evidence-distill)
+[**在线免安装 Playground ↗**](https://bobobo2026.github.io/xuanqing-mcp/) · [**npm 包主页 ↗**](https://www.npmjs.com/package/xuanqing-mcp) · [**完整版 Web 体验（道可道）↗**](https://daokedaoai.com/) · [**古籍语料与幻觉评测集 ↗**](https://github.com/bobobo2026/xuanqing-tianji-knowledge) · [**通用书籍蒸馏框架 ↗**](https://github.com/bobobo2026/evidence-distill)
 
 </div>
 
@@ -51,7 +52,7 @@
   "mcpServers": {
     "xuanqing": {
       "command": "npx",
-      "args": ["-y", "github:bobobo2026/xuanqing-mcp"]
+      "args": ["-y", "xuanqing-mcp"]
     }
   }
 }
@@ -69,16 +70,16 @@ npx skills add https://github.com/bobobo2026/xuanqing-mcp --skill xuanqing-fate
 
 ```bash
 # 体验基础关系表拦截（子卯为相刑而非相害）
-npx -y github:bobobo2026/xuanqing-mcp verify "子卯害"
+npx -y xuanqing-mcp verify "子卯害"
 
 # 体验跨典籍冲突并列（《三命通会》vs《滴天髓阐微》墓库口径）
-npx -y github:bobobo2026/xuanqing-mcp verify "墓库开库"
+npx -y xuanqing-mcp verify "墓库开库"
 
 # 体验乌鲁木齐真太阳时跨时辰预警（民用未时 → 真太阳时午时）
-npx -y github:bobobo2026/xuanqing-mcp bazi --date 1990-05-15 --time 14:30 --gender male --city 乌鲁木齐
+npx -y xuanqing-mcp bazi --date 1990-05-15 --time 14:30 --gender male --city 乌鲁木齐
 
 # 一键生成新中式水墨双盘 + 关系场 HTML/SVG 海报
-npx -y github:bobobo2026/xuanqing-mcp poster --date 1995-08-22 --time 09:15 --gender female --city 北京 --mode dual --out poster.html
+npx -y xuanqing-mcp poster --date 1995-08-22 --time 09:15 --gender female --city 北京 --mode dual --out poster.html
 ```
 
 ---

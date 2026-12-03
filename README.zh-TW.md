@@ -7,10 +7,11 @@
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
 [![CI](https://github.com/bobobo2026/xuanqing-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/bobobo2026/xuanqing-mcp/actions/workflows/ci.yml)
+[![npm 版本](https://img.shields.io/npm/v/xuanqing-mcp.svg?color=9E2F26)](https://www.npmjs.com/package/xuanqing-mcp)
 [![程式碼授權: MIT](https://img.shields.io/badge/Code-MIT-2D6A4F.svg)](LICENSE)
 [![古籍資料授權: CC BY-SA 4.0](https://img.shields.io/badge/Classical%20Excerpts-CC%20BY--SA%204.0-B08946.svg)](LICENSE-DATA.md)
 
-[**線上免安裝 Playground ↗**](https://bobobo2026.github.io/xuanqing-mcp/) · [**完整版 Web 體驗（道可道）↗**](https://daokedaoai.com/) · [**古籍語料與幻覺評測集 ↗**](https://github.com/bobobo2026/xuanqing-tianji-knowledge) · [**通用書籍蒸餾框架 ↗**](https://github.com/bobobo2026/evidence-distill)
+[**線上免安裝 Playground ↗**](https://bobobo2026.github.io/xuanqing-mcp/) · [**npm 套件主頁 ↗**](https://www.npmjs.com/package/xuanqing-mcp) · [**完整版 Web 體驗（道可道）↗**](https://daokedaoai.com/) · [**古籍語料與幻覺評測集 ↗**](https://github.com/bobobo2026/xuanqing-tianji-knowledge) · [**通用書籍蒸餾框架 ↗**](https://github.com/bobobo2026/evidence-distill)
 
 </div>
 
@@ -32,7 +33,7 @@
   "mcpServers": {
     "xuanqing": {
       "command": "npx",
-      "args": ["-y", "github:bobobo2026/xuanqing-mcp"]
+      "args": ["-y", "xuanqing-mcp"]
     }
   }
 }
@@ -43,7 +44,7 @@
 npx skills add https://github.com/bobobo2026/xuanqing-mcp --skill xuanqing-fate
 
 # 體驗台北立春邊界與紫微雙盤海報
-npx -y github:bobobo2026/xuanqing-mcp poster --date 2000-02-04 --time 21:30 --gender male --city 台北 --mode dual --out poster.html
+npx -y xuanqing-mcp poster --date 2000-02-04 --time 21:30 --gender male --city 台北 --mode dual --out poster.html
 ```
 
 完整文件與工具參數請參閱 [English README](README.md) 或 [简体中文 README](README.zh-CN.md)。資料來源與 CC BY-SA 4.0 授權請見 [`LICENSE-DATA.md`](LICENSE-DATA.md)。

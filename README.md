@@ -14,7 +14,7 @@
 [![Data License: CC BY-SA 4.0](https://img.shields.io/badge/Classical%20Excerpts-CC%20BY--SA%204.0-B08946.svg)](LICENSE-DATA.md)
 [![Node >= 22](https://img.shields.io/badge/Node-%3E%3D22-1B1917.svg)](package.json)
 
-[**Live Interactive Playground ↗**](https://bobobo2026.github.io/xuanqing-mcp/) · [**npm Package ↗**](https://www.npmjs.com/package/xuanqing-mcp) · [**Try Full Web App (DaoKeDao 道可道) ↗**](https://daokedaoai.com/) · [**Auditable Corpus & Benchmark ↗**](https://github.com/bobobo2026/xuanqing-tianji-knowledge) · [**Book Distillation Framework ↗**](https://github.com/bobobo2026/evidence-distill)
+[**Live Interactive Playground ↗**](https://bobobo2026.github.io/xuanqing-mcp/) · [**npm Package ↗**](https://www.npmjs.com/package/xuanqing-mcp) · [**Try Full Web App (DaoKeDao 道可道) ↗**](https://daokedaoai.com/) · [**iOS App: Daoyou 道友錄 ↗**](https://apps.apple.com/app/id6844408932) · [**iOS App: DaoKeDao 道可道 ↗**](https://apps.apple.com/app/id6791975516) · [**Auditable Corpus & Benchmark ↗**](https://github.com/bobobo2026/xuanqing-tianji-knowledge) · [**Book Distillation Framework ↗**](https://github.com/bobobo2026/evidence-distill)
 
 </div>
 

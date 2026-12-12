@@ -11,7 +11,7 @@
 [![程式碼授權: MIT](https://img.shields.io/badge/Code-MIT-2D6A4F.svg)](LICENSE)
 [![古籍資料授權: CC BY-SA 4.0](https://img.shields.io/badge/Classical%20Excerpts-CC%20BY--SA%204.0-B08946.svg)](LICENSE-DATA.md)
 
-[**線上免安裝 Playground ↗**](https://bobobo2026.github.io/xuanqing-mcp/) · [**npm 套件主頁 ↗**](https://www.npmjs.com/package/xuanqing-mcp) · [**完整版 Web 體驗（道可道）↗**](https://daokedaoai.com/) · [**古籍語料與幻覺評測集 ↗**](https://github.com/bobobo2026/xuanqing-tianji-knowledge) · [**通用書籍蒸餾框架 ↗**](https://github.com/bobobo2026/evidence-distill)
+[**線上免安裝 Playground ↗**](https://bobobo2026.github.io/xuanqing-mcp/) · [**npm 套件主頁 ↗**](https://www.npmjs.com/package/xuanqing-mcp) · [**完整版 Web 體驗（道可道）↗**](https://daokedaoai.com/) · [**iOS 離線版：道友錄 ↗**](https://apps.apple.com/app/id6844408932) · [**iOS 經典版：道可道 ↗**](https://apps.apple.com/app/id6791975516) · [**古籍語料與幻覺評測集 ↗**](https://github.com/bobobo2026/xuanqing-tianji-knowledge) · [**通用書籍蒸餾框架 ↗**](https://github.com/bobobo2026/evidence-distill)
 
 </div>
 
